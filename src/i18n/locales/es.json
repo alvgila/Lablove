@@ -1,0 +1,107 @@
+{
+  "brand": {
+    "name": "LOVE Sudamericana",
+    "tagline": "Laboratorio farmacéutico veterinario",
+    "aria": "LOVE Sudamericana"
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Nosotros",
+    "products": "Productos",
+    "professionalArea": "Área profesional",
+    "contact": "Contacto",
+    "cta": "Solicitar asesoría"
+  },
+  "language": {
+    "label": "Idioma",
+    "spanish": "ES",
+    "english": "EN"
+  },
+  "hero": {
+    "eyebrow": "Más de 70 años en oftalmología veterinaria",
+    "title": "Innovación en oftalmología veterinaria",
+    "description": "LOVE Sudamericana desarrolla soluciones oftálmicas de uso veterinario, pensadas para acompañar a profesionales en el tratamiento y cuidado ocular de pequeños y grandes animales.",
+    "primaryCta": "Ver productos",
+    "secondaryCta": "Área profesional",
+    "imageAlt": "Especialista en oftalmología veterinaria trabajando en un entorno de laboratorio farmacéutico",
+    "cardTitle": "Planta exclusiva para oftalmología",
+    "cardDescription": "Procesos orientados a evitar contaminaciones cruzadas y sostener estándares farmacéuticos de calidad."
+  },
+  "about": {
+    "eyebrow": "Nosotros",
+    "title": "Trayectoria, especialización y respaldo terapéutico",
+    "paragraphs": [
+      "Somos una empresa con más de 70 años de experiencia acumulada en el desarrollo, experimentación y fabricación de medicamentos de oftalmología veterinaria.",
+      "Desde nuestros inicios conservamos una vocación de liderazgo y apoyo terapéutico al profesional veterinario, con una planta modelo exclusiva para oftalmología animal.",
+      "Nuestra experiencia clínica y terapéutica nos posiciona como referente de consulta para universidades, asociaciones y entidades vinculadas a la salud veterinaria."
+    ],
+    "stats": [
+      {
+        "value": "+70",
+        "label": "años de experiencia en oftalmología veterinaria"
+      },
+      {
+        "value": "100%",
+        "label": "planta dedicada exclusivamente a oftalmología"
+      },
+      {
+        "value": "INT",
+        "label": "desarrollo orientado a normativas internacionales"
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "Productos",
+    "title": "Líneas diseñadas para la oftalmología veterinaria en animales de compañía y producción",
+    "cta": "Consultar disponibilidad",
+    "speciesLabel": "Especies sugeridas",
+    "items": [
+      {
+        "name": "Soluciones oftálmicas",
+        "description": "Medicamentos oftálmicos veterinarios desarrollados para el tratamiento y cuidado ocular de pequeños y grandes animales.",
+        "species": ["Caninos", "Felinos", "Equinos", "Bovinos"]
+      },
+      {
+        "name": "Protocolos terapéuticos",
+        "description": "Soporte técnico para acompañar la indicación profesional en patologías oftalmológicas de distintas especies.",
+        "species": ["Caninos", "Felinos", "Equinos", "Bovinos"]
+      },
+      {
+        "name": "Material profesional",
+        "description": "Documentación orientada a profesionales, distribuidores e instituciones vinculadas a la salud veterinaria.",
+        "species": ["Caninos", "Felinos", "Equinos", "Bovinos"]
+      }
+    ]
+  },
+  "professionalArea": {
+    "eyebrow": "Área profesional",
+    "title": "Información técnica para la práctica profesional",
+    "description": "Acceso a documentación, respaldo terapéutico y material de consulta para integrar nuestras soluciones con criterio profesional en pequeños y grandes animales.",
+    "cta": "Solicitar acceso",
+    "resources": [
+      "Fichas técnicas y bibliografía de respaldo",
+      "Capacitaciones para equipos veterinarios",
+      "Acompañamiento en protocolos terapéuticos",
+      "Canal directo para consultas profesionales e institucionales"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contacto",
+    "title": "Hablemos sobre tu práctica profesional",
+    "description": "Completá el formulario y nuestro equipo se pondrá en contacto para asesorarte sobre productos oftálmicos veterinarios, documentación técnica, disponibilidad y acceso profesional.",
+    "email": "contacto@lovesudamericana.com",
+    "region": "Atención regional para Sudamérica",
+    "fields": {
+      "firstName": "Nombre",
+      "lastName": "Apellido",
+      "email": "Email profesional",
+      "clinic": "Institución o establecimiento",
+      "message": "Mensaje"
+    },
+    "submit": "Enviar consulta"
+  },
+  "footer": {
+    "description": "Laboratorio farmacéutico veterinario con planta exclusiva para oftalmología animal.",
+    "copyright": "© 2026 LOVE Sudamericana. Todos los derechos reservados."
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "brand": {
+    "name": "LOVE Sudamericana",
+    "tagline": "Veterinary pharmaceutical laboratory",
+    "aria": "LOVE Sudamericana"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "professionalArea": "Professional area",
+    "contact": "Contact",
+    "cta": "Request consultation"
+  },
+  "language": {
+    "label": "Language",
+    "spanish": "ES",
+    "english": "EN"
+  },
+  "hero": {
+    "eyebrow": "More than 70 years in veterinary ophthalmology",
+    "title": "Innovation in veterinary ophthalmology",
+    "description": "LOVE Sudamericana develops ophthalmic solutions for veterinary use, designed to support professionals in the treatment and ocular care of small and large animals.",
+    "primaryCta": "View products",
+    "secondaryCta": "Professional area",
+    "imageAlt": "Veterinary ophthalmology specialist working in a pharmaceutical laboratory environment",
+    "cardTitle": "Exclusive ophthalmology plant",
+    "cardDescription": "Processes designed to prevent cross-contamination and maintain pharmaceutical quality standards."
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "Experience, specialization, and therapeutic support",
+    "paragraphs": [
+      "We are a company with more than 70 years of accumulated experience in the development, experimentation, and manufacturing of veterinary ophthalmology medicines.",
+      "Since our beginnings, we have maintained a vocation for leadership and therapeutic support for veterinary professionals, with a model plant dedicated exclusively to animal ophthalmology.",
+      "Our clinical and therapeutic experience positions us as a reference for universities, associations, and organizations connected to veterinary health."
+    ],
+    "stats": [
+      {
+        "value": "+70",
+        "label": "years of experience in veterinary ophthalmology"
+      },
+      {
+        "value": "100%",
+        "label": "plant dedicated exclusively to ophthalmology"
+      },
+      {
+        "value": "INT",
+        "label": "development aligned with international standards"
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "Products",
+    "title": "Lines designed for veterinary ophthalmology in companion and production animals",
+    "cta": "Check availability",
+    "speciesLabel": "Suggested species",
+    "items": [
+      {
+        "name": "Ophthalmic solutions",
+        "description": "Veterinary ophthalmic medicines developed for the treatment and ocular care of small and large animals.",
+        "species": ["Canine", "Feline", "Equine", "Bovine"]
+      },
+      {
+        "name": "Therapeutic protocols",
+        "description": "Technical support to guide professional indication in ophthalmic conditions across different species.",
+        "species": ["Canine", "Feline", "Equine", "Bovine"]
+      },
+      {
+        "name": "Professional material",
+        "description": "Documentation for professionals, distributors, and institutions connected to veterinary health.",
+        "species": ["Canine", "Feline", "Equine", "Bovine"]
+      }
+    ]
+  },
+  "professionalArea": {
+    "eyebrow": "Professional area",
+    "title": "Technical information for professional practice",
+    "description": "Access documentation, therapeutic support, and consultation material to integrate our solutions with professional judgment in small and large animals.",
+    "cta": "Request access",
+    "resources": [
+      "Technical sheets and supporting bibliography",
+      "Training for veterinary teams",
+      "Guidance on therapeutic protocols",
+      "Direct channel for professional and institutional inquiries"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's talk about your professional practice",
+    "description": "Complete the form and our team will contact you with guidance on veterinary ophthalmic products, technical documentation, availability, and professional access.",
+    "email": "contacto@lovesudamericana.com",
+    "region": "Regional support for South America",
+    "fields": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Professional email",
+      "clinic": "Institution or facility",
+      "message": "Message"
+    },
+    "submit": "Send inquiry"
+  },
+  "footer": {
+    "description": "Veterinary pharmaceutical laboratory with an exclusive plant for animal ophthalmology.",
+    "copyright": "© 2026 LOVE Sudamericana. All rights reserved."
+  }
+}
