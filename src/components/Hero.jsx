@@ -1,8 +1,26 @@
+import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import heroImage from '../assets/love-hero.png'
+import heroCatImage from '../assets/stock/hero-cat.jpeg'
+import heroDogImage from '../assets/stock/hero-dog.jpeg'
+import heroHorseImage from '../assets/stock/hero-horse.jpeg'
+
+const heroSlides = [
+  { image: heroDogImage, altKey: 'hero.imageAlt', position: 'object-[42%_50%]' },
+  { image: heroCatImage, altKey: 'hero.catImageAlt', position: 'object-center' },
+  { image: heroHorseImage, altKey: 'hero.horseImageAlt', position: 'object-center' },
+]
 
 function Hero() {
   const { t } = useTranslation()
+  const [activeSlide, setActiveSlide] = useState(0)
+
+  useEffect(() => {
+    const interval = window.setInterval(() => {
+      setActiveSlide((current) => (current + 1) % heroSlides.length)
+    }, 4500)
+
+    return () => window.clearInterval(interval)
+  }, [])
 
   return (
     <section id="inicio" className="relative overflow-hidden bg-[#F4F7FB]">
@@ -21,7 +39,7 @@ function Hero() {
           </p>
           <div className="mt-12 flex flex-col gap-4 sm:flex-row">
             <a
-              href="#productos"
+              href="/productos"
               className="inline-flex justify-center rounded-full bg-[#003F7D] px-8 py-4 text-sm font-bold text-[#FFFFFF] shadow-xl shadow-[#003F7D]/25 transition duration-300 hover:-translate-y-0.5 hover:bg-[#002F63] hover:shadow-2xl hover:shadow-[#003F7D]/30"
             >
               {t('hero.primaryCta')}
@@ -35,20 +53,41 @@ function Hero() {
           </div>
         </div>
 
-        <div className="relative pb-14 md:pb-12">
+        <div className="relative">
           <div className="absolute -inset-6 rounded-[2.5rem] bg-[#003F7D]/10 blur-2xl" />
           <div className="relative overflow-hidden rounded-[2rem] border border-[#FFFFFF] bg-[#F4F7FB] shadow-2xl shadow-[#002F63]/20">
-            <img
-              src={heroImage}
-              alt={t('hero.imageAlt')}
-              className="h-[440px] w-full object-cover md:h-[600px]"
-            />
-          </div>
-          <div className="absolute bottom-0 left-6 right-6 grid gap-3 rounded-2xl border border-[#5C6F9E]/25 bg-[#FFFFFF]/95 p-5 shadow-[0_22px_60px_#002F6320] backdrop-blur md:left-auto md:w-[22rem]">
-            <p className="text-sm font-bold text-[#002F63]">{t('hero.cardTitle')}</p>
-            <p className="text-sm leading-6 text-[#5C6F9E]">
-              {t('hero.cardDescription')}
-            </p>
+            {heroSlides.map((slide, index) => (
+              <img
+                key={slide.altKey}
+                src={slide.image}
+                alt={t(slide.altKey)}
+                className={`h-[420px] w-full object-cover transition-opacity duration-700 md:h-[560px] ${slide.position} ${
+                  activeSlide === index ? 'opacity-100' : 'absolute inset-0 opacity-0'
+                }`}
+              />
+            ))}
+            <div className="absolute inset-0 bg-gradient-to-t from-[#002F63]/30 via-transparent to-transparent" />
+            <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-5">
+              <div className="grid max-w-[22rem] gap-3 rounded-2xl border border-[#FFFFFF]/60 bg-[#FFFFFF]/92 p-5 shadow-[0_22px_60px_#002F6320] backdrop-blur">
+                <p className="text-sm font-bold text-[#002F63]">{t('hero.cardTitle')}</p>
+                <p className="text-sm leading-6 text-[#5C6F9E]">
+                  {t('hero.cardDescription')}
+                </p>
+              </div>
+              <div className="flex rounded-full border border-[#FFFFFF]/60 bg-[#FFFFFF]/85 p-1.5 shadow-sm backdrop-blur">
+                {heroSlides.map((slide, index) => (
+                  <button
+                    key={slide.altKey}
+                    type="button"
+                    aria-label={t('hero.slideButton', { number: index + 1 })}
+                    onClick={() => setActiveSlide(index)}
+                    className={`h-2.5 rounded-full transition-all duration-300 ${
+                      activeSlide === index ? 'w-7 bg-[#003F7D]' : 'w-2.5 bg-[#5C6F9E]/35 hover:bg-[#5C6F9E]/60'
+                    }`}
+                  />
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>

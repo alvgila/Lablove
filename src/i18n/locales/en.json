@@ -23,9 +23,12 @@
     "description": "LOVE Sudamericana develops ophthalmic solutions for veterinary use, designed to support professionals in the treatment and ocular care of small and large animals.",
     "primaryCta": "View products",
     "secondaryCta": "Professional area",
-    "imageAlt": "Veterinary ophthalmology specialist working in a pharmaceutical laboratory environment",
-    "cardTitle": "Exclusive ophthalmology plant",
-    "cardDescription": "Processes designed to prevent cross-contamination and maintain pharmaceutical quality standards."
+    "imageAlt": "Veterinary professional examining a dog's eye",
+    "catImageAlt": "Veterinary ocular evaluation in a feline",
+    "horseImageAlt": "Veterinary ocular evaluation in an equine",
+    "slideButton": "View banner image {{number}}",
+    "cardTitle": "From development to ocular care",
+    "cardDescription": "Pharmaceutical solutions designed to support veterinary practice in small and large animals."
   },
   "about": {
     "eyebrow": "About",
@@ -52,26 +55,817 @@
   },
   "products": {
     "eyebrow": "Products",
-    "title": "Lines designed for veterinary ophthalmology in companion and production animals",
-    "cta": "Check availability",
+    "title": "Veterinary ophthalmic portfolio",
+    "homeTitle": "Ophthalmic solutions for every need",
+    "homeDescription": "The LOVE portfolio is organized to support professional consultation according to patient type and veterinary use context.",
+    "viewAll": "View all products",
+    "categoryCta": "View products",
+    "catalogEyebrow": "Product catalog",
+    "catalogTitle": "Ophthalmic solutions for veterinary practice",
+    "catalogDescription": "Explore the complete portfolio of veterinary ophthalmic solutions, materials, and products from LOVE Sudamericana.",
+    "cta": "View technical sheet",
+    "imagePlaceholder": "Product photo",
     "speciesLabel": "Suggested species",
+    "categories": [
+      {
+        "id": "lubricantes-oculares",
+        "href": "/productos#lubricantes-oculares",
+        "icon": "lubricants",
+        "title": "Ocular lubricants",
+        "catalogTitle": "Ocular lubricants",
+        "description": "Hydration, lubrication, and comfort for the ocular surface.",
+        "productSlugs": [
+          "lubricell",
+          "ciclocell"
+        ]
+      },
+      {
+        "id": "antibioticos-oftalmicos",
+        "href": "/productos#antibioticos-oftalmicos",
+        "icon": "antibiotics",
+        "title": "Ophthalmic antibiotics",
+        "catalogTitle": "Ophthalmic antibiotics",
+        "description": "Solutions for professional protocols addressing ocular infections.",
+        "productSlugs": [
+          "visufenicol",
+          "pinkeye-sin",
+          "tobra",
+          "gentamicina",
+          "ofloxacina",
+          "antibacteriano-sin",
+          "cc-t"
+        ]
+      },
+      {
+        "id": "antiinflamatorios-oftalmicos",
+        "href": "/productos#antiinflamatorios-oftalmicos",
+        "icon": "antiInflammatory",
+        "title": "Ophthalmic anti-inflammatories",
+        "catalogTitle": "Ophthalmic anti-inflammatories",
+        "description": "Products to support professional management of ocular inflammation.",
+        "productSlugs": [
+          "prednisolona",
+          "tobra-d",
+          "pinkeye-con",
+          "antibacteriano-con",
+          "antialergico"
+        ]
+      },
+      {
+        "id": "higiene-ocular",
+        "href": "/productos#higiene-ocular",
+        "icon": "hygiene",
+        "title": "Ocular hygiene",
+        "catalogTitle": "Ocular hygiene",
+        "description": "Cleaning and preparation of the ocular surface before or during professional care.",
+        "productSlugs": [
+          "vistasedan"
+        ]
+      },
+      {
+        "id": "diagnostico-oftalmico",
+        "href": "/productos#diagnostico-oftalmico",
+        "icon": "diagnostics",
+        "title": "Diagnostic solutions",
+        "catalogTitle": "Diagnostic solutions",
+        "description": "Materials to evaluate ocular parameters and guide professional decisions.",
+        "productSlugs": [
+          "test-schirmer"
+        ]
+      },
+      {
+        "id": "tratamientos-complementarios",
+        "href": "/productos#tratamientos-complementarios",
+        "icon": "complementary",
+        "title": "Complementary treatments",
+        "catalogTitle": "Complementary treatments",
+        "description": "Specific therapies to complement veterinary ophthalmic protocols.",
+        "productSlugs": [
+          "cicatrizante",
+          "antiviral",
+          "atropina",
+          "glaucovet",
+          "paracataratas",
+          "isami"
+        ]
+      }
+    ],
     "items": [
       {
-        "name": "Ophthalmic solutions",
-        "description": "Veterinary ophthalmic medicines developed for the treatment and ocular care of small and large animals.",
-        "species": ["Canine", "Feline", "Equine", "Bovine"]
+        "slug": "ciclocell",
+        "shortName": "CC",
+        "name": "Ciclocell",
+        "category": "Immunomodulator / dry eye",
+        "description": "Topical immunomodulator with lacrimomimetic effect.",
+        "imageAlt": "Ciclocell product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Topical immunomodulator with lacrimomimetic effect."
+          },
+          {
+            "label": "Formula",
+            "value": "Cyclosporine A 0.2%, 0.5%, 1% and 2% with diluent for extemporaneous preparation."
+          },
+          {
+            "label": "Indications",
+            "value": "Dry eye by increased physiological tear secretion; lacrimal gland tissue regeneration in dogs with KCS and PANNUS; mucin deficit therapy."
+          },
+          {
+            "label": "Dosage",
+            "value": "Instill in affected eye(s) every 12 h for 15 days. Repeat Schirmer Test and adjust dose according to results."
+          }
+        ]
       },
       {
-        "name": "Therapeutic protocols",
-        "description": "Technical support to guide professional indication in ophthalmic conditions across different species.",
-        "species": ["Canine", "Feline", "Equine", "Bovine"]
+        "slug": "cicatrizante",
+        "shortName": "CI",
+        "name": "Cicatrizante Ocular",
+        "category": "Healing support / ointment",
+        "description": "Broad-spectrum antibiotic, anesthetic, keratoplastic and tissue regenerator.",
+        "imageAlt": "Cicatrizante LOVE product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Broad-spectrum antibiotic, anesthetic, keratoplastic and tissue regenerator."
+          },
+          {
+            "label": "Formula",
+            "value": "Neomycin, gentamicin, lidocaine, L-cystine, L-asparagine, L-glutamine, vitamins A and D2 and excipients."
+          },
+          {
+            "label": "Indications",
+            "value": "Infectious processes of conjunctiva, eyelid and anterior segment; corneal ulcer/trauma, keratitis, foreign body removal and post-surgical treatment."
+          },
+          {
+            "label": "Dosage",
+            "value": "Apply 0.5 cm of ointment every 6 h in the conjunctival sac of the affected eye. Duration according to veterinary discretion."
+          }
+        ]
       },
       {
-        "name": "Professional material",
-        "description": "Documentation for professionals, distributors, and institutions connected to veterinary health.",
-        "species": ["Canine", "Feline", "Equine", "Bovine"]
+        "slug": "cc-t",
+        "shortName": "CC&T",
+        "name": "CC&T",
+        "category": "Antibacterial / ointment",
+        "description": "Ophthalmic antibacterial ointment for superficial infections and ulcerative keratitis.",
+        "imageAlt": "CC&T product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Ophthalmic antibacterial ointment for superficial infections and ulcerative keratitis."
+          },
+          {
+            "label": "Formula",
+            "value": "Chlortetracycline hydrochloride 1 g - Excipients q.s. 100 g."
+          },
+          {
+            "label": "Indications",
+            "value": "Ocular bacterial infections, superficial and ulcerative keratitis; first choice in mucopurulent conjunctivitis caused by Chlamydia."
+          },
+          {
+            "label": "Dosage",
+            "value": "Apply a rice-grain sized amount in the conjunctival sac. Start every 2-3 h, then reduce frequency once controlled."
+          }
+        ]
+      },
+      {
+        "slug": "isami",
+        "shortName": "IS",
+        "name": "Isami",
+        "category": "Dermal",
+        "description": "Antifungal, antibiotic, anti-inflammatory, dermal regeneration and anesthetic cream.",
+        "imageAlt": "Isami product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Antifungal, antibiotic, anti-inflammatory, dermal regeneration and anesthetic cream."
+          },
+          {
+            "label": "Formula",
+            "value": "Neomycin, micronized ketoconazole, triamcinolone, vitamin A, vitamin D, lidocaine and excipients."
+          },
+          {
+            "label": "Indications",
+            "value": "Topical treatment of inflammatory, infectious, allergic and pruritic dermatitis and dermatosis."
+          },
+          {
+            "label": "Dosage",
+            "value": "Clean and dry the lesion; apply a thin layer over the affected surface and adjacent skin twice daily."
+          }
+        ]
+      },
+      {
+        "slug": "lubricell",
+        "shortName": "LU",
+        "name": "Lubricell",
+        "category": "Eye lubricant",
+        "description": "Carboxymethylcellulose increases tear viscosity and tear film stability.",
+        "imageAlt": "Lubricell product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Carboxymethylcellulose increases tear viscosity and tear film stability."
+          },
+          {
+            "label": "Formula",
+            "value": "Carboxymethylcellulose 0.5 g - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "Symptomatic treatment of inadequate tear production of various etiologies."
+          },
+          {
+            "label": "Dosage",
+            "value": "1-2 drops several times daily in the affected eye. Duration according to veterinary advice."
+          }
+        ]
+      },
+      {
+        "slug": "visufenicol",
+        "shortName": "VF",
+        "name": "Visufenicol",
+        "category": "Antibacterial",
+        "description": "Broad-spectrum antibiotic with rapid penetration, decongestant, anesthetic and epithelial regeneration.",
+        "imageAlt": "Visufenicol product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Broad-spectrum antibiotic with rapid penetration, decongestant, anesthetic and epithelial regeneration."
+          },
+          {
+            "label": "Formula",
+            "value": "Chloramphenicol sodium hemisuccinate, naphazoline, lidocaine, vitamin A palmitate and excipients."
+          },
+          {
+            "label": "Indications",
+            "value": "Conjunctivitis, blepharitis, keratitis, episcleritis, iritis, uveitis, corneal ulcer and post-operative treatment."
+          },
+          {
+            "label": "Dosage",
+            "value": "Apply a thin layer of ophthalmic ointment every 6 h into the conjunctival sac of the affected eye."
+          }
+        ]
+      },
+      {
+        "slug": "pinkeye-sin",
+        "shortName": "PE",
+        "name": "Pinkeye without corticosteroid",
+        "category": "Large animals / antibacterial",
+        "description": "Micronized ophthalmic spray for infectious processes in large animals, without corticosteroid.",
+        "imageAlt": "Pinkeye without corticosteroid product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Micronized ophthalmic spray for infectious processes in large animals, without corticosteroid."
+          },
+          {
+            "label": "Formula",
+            "value": "Gramicidin, neomycin, gentamicin, zinc sulfate, proparacaine, naphazoline, diphenhydramine, crystal violet, EDTA and excipients."
+          },
+          {
+            "label": "Indications",
+            "value": "Infectious keratoconjunctivitis in cattle, horses, pigs, goats and infectious processes in large animals."
+          },
+          {
+            "label": "Dosage",
+            "value": "Apply once every 12 h."
+          }
+        ]
+      },
+      {
+        "slug": "pinkeye-con",
+        "shortName": "PE+",
+        "name": "Pinkeye with corticosteroid",
+        "category": "Large animals / antibacterial with corticosteroid",
+        "description": "Micronized ophthalmic spray for infectious processes with inflammatory components in large animals.",
+        "imageAlt": "Pinkeye with corticosteroid product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Micronized ophthalmic spray for infectious processes with inflammatory components in large animals."
+          },
+          {
+            "label": "Formula",
+            "value": "Gramicidin, neomycin, gentamicin, dexamethasone, zinc sulfate, proparacaine, naphazoline, diphenhydramine, crystal violet, EDTA and excipients."
+          },
+          {
+            "label": "Indications",
+            "value": "Infectious keratoconjunctivitis in cattle, horses, pigs, goats and infectious processes in large animals with inflammatory components."
+          },
+          {
+            "label": "Dosage",
+            "value": "Apply once every 12 h."
+          }
+        ]
+      },
+      {
+        "slug": "tobra",
+        "shortName": "TO",
+        "name": "Tobra Oftal",
+        "category": "Antibacterial",
+        "description": "Aminoglycoside antibiotic with bactericidal power against Gram positive and Gram negative bacteria.",
+        "imageAlt": "Tobra product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Aminoglycoside antibiotic with bactericidal power against Gram positive and Gram negative bacteria."
+          },
+          {
+            "label": "Formula",
+            "value": "Tobramycin sulfate 0.300 g - Naphazoline hydrochloride 0.050 g - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "External ocular infections, conjunctivitis, blepharitis, keratitis, dacryocystitis and corneal ulcer."
+          },
+          {
+            "label": "Dosage",
+            "value": "Attack: 2 drops every 4 h for 3 days in both eyes. Maintenance: 1 drop every 6 h for the next 4 days."
+          }
+        ]
+      },
+      {
+        "slug": "tobra-d",
+        "shortName": "TD",
+        "name": "Tobra Oftal D",
+        "category": "Antibacterial with corticosteroid",
+        "description": "Tobramycin associated with dexamethasone for antibacterial and anti-inflammatory action.",
+        "imageAlt": "Tobra D product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Tobramycin associated with dexamethasone for antibacterial and anti-inflammatory action."
+          },
+          {
+            "label": "Formula",
+            "value": "Tobramycin sulfate, naphazoline, dexamethasone sodium phosphate and excipients."
+          },
+          {
+            "label": "Indications",
+            "value": "Bacterial conjunctivitis, blepharitis, keratitis, foreign body removal, before and after surgery."
+          },
+          {
+            "label": "Dosage",
+            "value": "1 drop every 4 h in both eyes."
+          }
+        ]
+      },
+      {
+        "slug": "gentamicina",
+        "shortName": "GE",
+        "name": "Gentamicina LOVE",
+        "category": "Antibacterial",
+        "description": "Broad-spectrum antibiotic including Gram negative bacteria resistant to other antibiotics. Decongestant.",
+        "imageAlt": "Gentamicina LOVE product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Broad-spectrum antibiotic including Gram negative bacteria resistant to other antibiotics. Decongestant."
+          },
+          {
+            "label": "Formula",
+            "value": "Gentamicin sulfate 0.300 g - Naphazoline hydrochloride 0.050 g - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "Bacterial infections in lacrimal ducts and adjacent skin; conjunctivitis, corneal ulcer, keratitis, uveitis and iritis."
+          },
+          {
+            "label": "Dosage",
+            "value": "1-2 drops in both eyes, 2-4 times daily."
+          }
+        ]
+      },
+      {
+        "slug": "ofloxacina",
+        "shortName": "OF",
+        "name": "Ofloxacin LOVE with hyaluronic acid",
+        "category": "Antibacterial",
+        "description": "Broad-spectrum bactericidal antibiotic associated with hyaluronic acid.",
+        "imageAlt": "Ofloxacina LOVE product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Broad-spectrum bactericidal antibiotic associated with hyaluronic acid."
+          },
+          {
+            "label": "Formula",
+            "value": "Ofloxacin 0.3 g - Hyaluronic Acid 0.3 g - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "Gram positive and Gram negative bacteria; conjunctivitis, corneal ulcers, keratitis and pre/post-surgical prophylaxis."
+          },
+          {
+            "label": "Dosage",
+            "value": "Corneal ulcers: 1-2 drops every 2 h days 1-2, every 4 h days 3-7, then every 6 h. Attack: 1 drop every 4 h; maintenance: every 6 h."
+          }
+        ]
+      },
+      {
+        "slug": "antibacteriano-sin",
+        "shortName": "AB",
+        "name": "Antibacterial without corticosteroid",
+        "category": "Antibacterial",
+        "description": "Antibacterial ophthalmic solution without corticosteroid for professional protocols.",
+        "imageAlt": "Antibacterial without corticosteroid product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Antibacterial ophthalmic solution without corticosteroid for professional protocols."
+          },
+          {
+            "label": "Formula",
+            "value": "Refer to the product technical sheet for the specific formula."
+          },
+          {
+            "label": "Indications",
+            "value": "Ophthalmic antibacterial protocols indicated by the veterinary professional."
+          },
+          {
+            "label": "Dosage",
+            "value": "According to veterinary criteria and current technical sheet."
+          }
+        ]
+      },
+      {
+        "slug": "antibacteriano-con",
+        "shortName": "AB+",
+        "name": "Antibacterial with corticosteroid",
+        "category": "Antibacterial with corticosteroid",
+        "description": "Antibiotic, anti-inflammatory, anti-allergic and decongestive.",
+        "imageAlt": "Antibacterial with corticosteroid product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Antibiotic, anti-inflammatory, anti-allergic and decongestive."
+          },
+          {
+            "label": "Formula",
+            "value": "Gramicidin, neomycin, hydrocortisone, naphazoline, polymyxin B, disodium EDTA and excipients."
+          },
+          {
+            "label": "Indications",
+            "value": "Conjunctivitis, keratoconjunctivitis, blepharitis, blepharoconjunctivitis and dacryocystitis caused by Gram positive and Gram negative germs."
+          },
+          {
+            "label": "Dosage",
+            "value": "According to medical criteria and diagnosis. Indicative dose: 2 drops every 6 h in both eyes."
+          }
+        ]
+      },
+      {
+        "slug": "antialergico",
+        "shortName": "AA",
+        "name": "Antialérgico LOVE",
+        "category": "Antiallergic",
+        "description": "Anti-allergic, anti-inflammatory, vasoconstrictor and antibiotic.",
+        "imageAlt": "Antialérgico LOVE product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Anti-allergic, anti-inflammatory, vasoconstrictor and antibiotic."
+          },
+          {
+            "label": "Formula",
+            "value": "Hydrocortisone, diphenhydramine, naphazoline, polymyxin B and excipients."
+          },
+          {
+            "label": "Indications",
+            "value": "Conjunctival hyperemia, blepharitis, allergic/chronic conjunctivitis, scleritis, keratitis, dermatitis, edema and corneal neovascularization."
+          },
+          {
+            "label": "Dosage",
+            "value": "1 drop every 6 h in both eyes."
+          }
+        ]
+      },
+      {
+        "slug": "antiviral",
+        "shortName": "AV",
+        "name": "Antiviral IDU-LOVE",
+        "category": "Antiviral",
+        "description": "Prevention and treatment of ocular viral infections.",
+        "imageAlt": "Antiviral LOVE product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Prevention and treatment of ocular viral infections."
+          },
+          {
+            "label": "Formula",
+            "value": "Idoxuridine 120 mg - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "Herpetic keratitis, herpes simplex, viral conjunctivitis and prophylaxis in corneal surgery or lesions."
+          },
+          {
+            "label": "Dosage",
+            "value": "Instill 1-2 drops every 2-3 hours."
+          }
+        ]
+      },
+      {
+        "slug": "prednisolona",
+        "shortName": "PR",
+        "name": "Prednisolone Plus LOVE",
+        "category": "Anti-inflammatory",
+        "description": "Anti-inflammatory, decongestant and vasoconstrictor with high penetration.",
+        "imageAlt": "Prednisolona LOVE product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Anti-inflammatory, decongestant and vasoconstrictor with high penetration."
+          },
+          {
+            "label": "Formula",
+            "value": "Prednisolone acetate 1000 mg - Phenylephrine hydrochloride 120 mg - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "Ocular allergies and inflammatory processes of conjunctiva, cornea and anterior eye segment."
+          },
+          {
+            "label": "Dosage",
+            "value": "Apply 1-2 drops 2-4 times daily in the conjunctival sac; first 24 h may be increased under professional criteria."
+          }
+        ]
+      },
+      {
+        "slug": "atropina",
+        "shortName": "AT",
+        "name": "Atropina LOVE",
+        "category": "Mydriatic / cycloplegic",
+        "description": "Mydriatic and cycloplegic agent.",
+        "imageAlt": "Atropina LOVE product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Mydriatic and cycloplegic agent."
+          },
+          {
+            "label": "Formula",
+            "value": "Atropine sulfate 1.00 g - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "Inflammatory conditions of iris and ciliary body, pain reduction, diagnosis and prevention of synechiae."
+          },
+          {
+            "label": "Dosage",
+            "value": "Mydriasis: 1 drop. Moderate uveitis: 1-2 drops every 24 h. Severe uveitis: 1 drop up to 4 times daily."
+          }
+        ]
+      },
+      {
+        "slug": "glaucovet",
+        "shortName": "GV",
+        "name": "Glaucovet",
+        "category": "Antiglaucoma",
+        "description": "Strong anti-glaucoma ophthalmic solution.",
+        "imageAlt": "Glaucovet product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Strong anti-glaucoma ophthalmic solution."
+          },
+          {
+            "label": "Formula",
+            "value": "Pilocarpine hydrochloride 1 g - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "All types of glaucoma."
+          },
+          {
+            "label": "Dosage",
+            "value": "Open-angle glaucoma: 1 drop every 6 h lifelong. Closed-angle glaucoma: intensive initial schedule according to veterinary criteria."
+          }
+        ]
+      },
+      {
+        "slug": "paracataratas",
+        "shortName": "PC",
+        "name": "Paracataratas LOVE",
+        "category": "Lens support",
+        "description": "Delays degenerative processes of crystalline fibers.",
+        "imageAlt": "Paracataratas LOVE product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Delays degenerative processes of crystalline fibers."
+          },
+          {
+            "label": "Formula",
+            "value": "Potassium iodide 0.150 g - Sodium iodide 0.150 g - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "All types of cataracts."
+          },
+          {
+            "label": "Dosage",
+            "value": "After attack dose under veterinary advice, 1 drop every 8 h in both eyes; lifelong treatment."
+          }
+        ]
+      },
+      {
+        "slug": "vistasedan",
+        "shortName": "VS",
+        "name": "Vistasedan",
+        "category": "Eye wash",
+        "description": "Decongestant, antiseptic and sedative eye wash.",
+        "imageAlt": "Vistasedan product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Decongestant, antiseptic and sedative eye wash."
+          },
+          {
+            "label": "Formula",
+            "value": "Naphazoline hydrochloride 0.050 g - Boric acid 0.050 g - Sodium borate 0.050 g - Excipients q.s. 100 ml."
+          },
+          {
+            "label": "Indications",
+            "value": "Eye wash before treatment of ocular illness or manifestation. Foreign particles or exudate removal."
+          },
+          {
+            "label": "Dosage",
+            "value": "Instill continuously on the eye from the nasal angle to the auricular angle."
+          }
+        ]
+      },
+      {
+        "slug": "test-schirmer",
+        "shortName": "TS",
+        "name": "Schirmer Test",
+        "category": "Diagnostics",
+        "description": "Test used to diagnose dry eye and evaluate tear secretion.",
+        "imageAlt": "Schirmer Test product photo",
+        "species": [
+          "Canine",
+          "Feline",
+          "Equine",
+          "Bovine"
+        ],
+        "details": [
+          {
+            "label": "Description",
+            "value": "Test used to diagnose dry eye and evaluate tear secretion."
+          },
+          {
+            "label": "Formula",
+            "value": "Sterile diagnostic strips."
+          },
+          {
+            "label": "Indications",
+            "value": "Evaluation of tear production and diagnostic support in dry eye."
+          },
+          {
+            "label": "Dosage",
+            "value": "Diagnostic use according to professional Schirmer Test technique."
+          }
+        ]
       }
-    ]
+    ],
+    "detailPage": {
+      "backToCatalog": "Back to catalog",
+      "eyebrow": "Product technical sheet",
+      "species": "Suggested species",
+      "formula": "Formula",
+      "component": "Component",
+      "detail": "Detail",
+      "notFoundTitle": "Product not found",
+      "notFoundDescription": "The requested sheet is not available in the catalog."
+    }
   },
   "professionalArea": {
     "eyebrow": "Professional area",

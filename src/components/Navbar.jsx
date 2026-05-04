@@ -3,11 +3,11 @@ import logo from '../assets/love-logo.png'
 import LanguageSwitcher from './LanguageSwitcher'
 
 const navItems = [
-  { labelKey: 'nav.home', href: '#inicio' },
-  { labelKey: 'nav.about', href: '#nosotros' },
-  { labelKey: 'nav.products', href: '#productos' },
-  { labelKey: 'nav.professionalArea', href: '#area-profesional' },
-  { labelKey: 'nav.contact', href: '#contacto' },
+  { labelKey: 'nav.home', href: '/#inicio' },
+  { labelKey: 'nav.about', href: '/#nosotros' },
+  { labelKey: 'nav.products', href: '/productos' },
+  { labelKey: 'nav.professionalArea', href: '/#area-profesional' },
+  { labelKey: 'nav.contact', href: '/#contacto' },
 ]
 
 function Navbar() {
@@ -17,7 +17,7 @@ function Navbar() {
     <header className="sticky inset-x-0 top-0 z-50 border-b border-[#5C6F9E]/20 bg-[#FFFFFF]/95 shadow-[0_10px_30px_#002F6312] backdrop-blur-xl">
       <nav className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="flex h-24 items-center justify-between">
-          <a href="#inicio" className="flex items-center gap-3" aria-label={t('brand.aria')}>
+          <a href="/#inicio" className="flex items-center gap-3" aria-label={t('brand.aria')}>
             <img
               src={logo}
               alt=""
@@ -48,7 +48,7 @@ function Navbar() {
           <div className="hidden items-center gap-3 md:flex">
             <LanguageSwitcher />
             <a
-              href="#contacto"
+              href="/#contacto"
               className="rounded-full bg-[#003F7D] px-5 py-3 text-sm font-semibold text-[#FFFFFF] shadow-lg shadow-[#003F7D]/20 transition duration-300 hover:-translate-y-0.5 hover:bg-[#002F63] hover:shadow-xl hover:shadow-[#003F7D]/25"
             >
               {t('nav.cta')}
