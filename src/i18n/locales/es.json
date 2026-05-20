@@ -1,13 +1,15 @@
 {
   "brand": {
     "name": "LOVE Sudamericana",
-    "tagline": "Laboratorio farmacéutico veterinario",
+    "tagline": "Líder en oftalmología veterinaria",
     "aria": "LOVE Sudamericana"
   },
   "nav": {
     "home": "Inicio",
     "about": "Nosotros",
     "products": "Productos",
+    "distributors": "Distribuidores",
+    "export": "Comercio exterior",
     "professionalArea": "Área profesional",
     "contact": "Contacto",
     "cta": "Solicitar asesoría"
@@ -19,53 +21,57 @@
   },
   "hero": {
     "eyebrow": "Más de 70 años en oftalmología veterinaria",
-    "title": "Innovación en oftalmología veterinaria",
-    "description": "LOVE Sudamericana desarrolla soluciones oftálmicas de uso veterinario, pensadas para acompañar a profesionales en el tratamiento y cuidado ocular de pequeños y grandes animales.",
+    "title": "Medicamentos oftálmicos para uso veterinario",
+    "description": "LOVE Sudamericana formula y fabrica productos para el cuidado ocular de pequeños y grandes animales, con una planta dedicada exclusivamente a oftalmología animal.",
     "primaryCta": "Ver productos",
     "secondaryCta": "Área profesional",
     "imageAlt": "Profesional veterinario examinando el ojo de un perro",
     "catImageAlt": "Evaluación ocular veterinaria en un felino",
     "horseImageAlt": "Evaluación ocular veterinaria en un equino",
     "slideButton": "Ver imagen {{number}} del banner",
-    "cardTitle": "Del desarrollo al cuidado ocular",
-    "cardDescription": "Soluciones farmacéuticas pensadas para acompañar la práctica veterinaria en pequeños y grandes animales."
+    "cardTitle": "Especialistas en salud ocular animal",
+    "cardDescription": "De la clínica al campo, soluciones para cada necesidad ocular."
   },
   "about": {
     "eyebrow": "Nosotros",
-    "title": "Trayectoria, especialización y respaldo terapéutico",
+    "title": "Especialización oftálmica con alcance regional",
     "paragraphs": [
-      "Somos una empresa con más de 70 años de experiencia acumulada en el desarrollo, experimentación y fabricación de medicamentos de oftalmología veterinaria.",
-      "Desde nuestros inicios conservamos una vocación de liderazgo y apoyo terapéutico al profesional veterinario, con una planta modelo exclusiva para oftalmología animal.",
-      "Nuestra experiencia clínica y terapéutica nos posiciona como referente de consulta para universidades, asociaciones y entidades vinculadas a la salud veterinaria."
+      "Desarrollamos y fabricamos medicamentos oftálmicos veterinarios con una línea pensada para pequeños animales, grandes animales y contextos productivos.",
+      "Trabajamos con una planta modelo exclusiva para oftalmología animal y procesos orientados a estándares internacionales.",
+      "Nuestra presencia regional nos permite responder a distintas realidades clínicas, sanitarias y comerciales en Sudamérica."
     ],
     "stats": [
       {
-        "value": "+70",
-        "label": "años de experiencia en oftalmología veterinaria"
+        "value": "+12",
+        "label": "países con presencia comercial y técnica"
       },
       {
         "value": "100%",
-        "label": "planta dedicada exclusivamente a oftalmología"
+        "label": "planta dedicada a oftalmología animal"
       },
       {
         "value": "INT",
-        "label": "desarrollo orientado a normativas internacionales"
+        "label": "procesos orientados a estándares internacionales"
       }
     ]
   },
   "products": {
     "eyebrow": "Productos",
     "title": "Portfolio oftálmico veterinario",
-    "homeTitle": "Soluciones oftálmicas para cada necesidad",
-    "homeDescription": "El portfolio LOVE se organiza para facilitar la consulta profesional según el tipo de paciente y el contexto de uso veterinario.",
-    "viewAll": "Ver todos los productos",
-    "categoryCta": "Ver productos",
+    "homeTitle": "Soluciones oftálmicas para cada desafío veterinario",
+    "homeDescription": "Un portfolio especializado para acompañar la práctica clínica y productiva: lubricación, infecciones, inflamación, higiene, diagnóstico y terapias de apoyo para pequeños y grandes animales.",
+    "viewAll": "Ver catálogo completo",
+    "categoryCta": "Explorar línea",
     "catalogEyebrow": "Catálogo de productos",
-    "catalogTitle": "Soluciones oftálmicas para la práctica veterinaria",
-    "catalogDescription": "Explorá el portfolio completo de soluciones, materiales y productos oftálmicos veterinarios de LOVE Sudamericana.",
-    "cta": "Ver ficha técnica",
+    "catalogTitle": "Catálogo oftálmico para la práctica veterinaria",
+    "catalogDescription": "Explorá el portfolio completo de medicamentos, materiales y productos oftálmicos de LOVE Sudamericana.",
+    "cta": "Ver ficha completa",
     "imagePlaceholder": "Foto del producto",
     "speciesLabel": "Especies sugeridas",
+    "animalGroups": {
+      "small": "Pequeños animales",
+      "large": "Grandes animales"
+    },
     "categories": [
       {
         "id": "lubricantes-oculares",
@@ -73,7 +79,7 @@
         "icon": "lubricants",
         "title": "Lubricantes oculares",
         "catalogTitle": "Lubricantes oculares",
-        "description": "Hidratación, lubricación y confort para la superficie ocular.",
+        "description": "Hidratación, confort y soporte de la película lagrimal para el cuidado ocular diario.",
         "productSlugs": [
           "lubricell",
           "ciclocell"
@@ -85,7 +91,7 @@
         "icon": "antibiotics",
         "title": "Antibióticos oftálmicos",
         "catalogTitle": "Antibióticos oftálmicos",
-        "description": "Soluciones para protocolos profesionales frente a infecciones oculares.",
+        "description": "Presentaciones en soluciones y ungüentos para acompañar el abordaje de infecciones oculares.",
         "productSlugs": [
           "visufenicol",
           "pinkeye-sin",
@@ -102,7 +108,7 @@
         "icon": "antiInflammatory",
         "title": "Antiinflamatorios oftálmicos",
         "catalogTitle": "Antiinflamatorios oftálmicos",
-        "description": "Productos para acompañar el manejo profesional de inflamación ocular.",
+        "description": "Opciones para el manejo de inflamación, congestión y cuadros combinados.",
         "productSlugs": [
           "prednisolona",
           "tobra-d",
@@ -117,7 +123,7 @@
         "icon": "hygiene",
         "title": "Higiene ocular",
         "catalogTitle": "Higiene ocular",
-        "description": "Limpieza y preparación de la superficie ocular antes o durante el cuidado profesional.",
+        "description": "Preparación, lavado y cuidado de la superficie ocular antes o durante la atención.",
         "productSlugs": [
           "vistasedan"
         ]
@@ -126,9 +132,9 @@
         "id": "diagnostico-oftalmico",
         "href": "/productos#diagnostico-oftalmico",
         "icon": "diagnostics",
-        "title": "Soluciones para diagnóstico",
-        "catalogTitle": "Soluciones para diagnóstico",
-        "description": "Materiales para evaluar parámetros oculares y orientar la decisión profesional.",
+        "title": "Diagnóstico oftálmico",
+        "catalogTitle": "Diagnóstico oftálmico",
+        "description": "Herramientas prácticas para evaluar parámetros oculares y orientar decisiones clínicas.",
         "productSlugs": [
           "test-schirmer"
         ]
@@ -139,7 +145,7 @@
         "icon": "complementary",
         "title": "Tratamientos complementarios",
         "catalogTitle": "Tratamientos complementarios",
-        "description": "Terapias específicas para complementar protocolos oftálmicos veterinarios.",
+        "description": "Terapias específicas para reforzar protocolos oftálmicos veterinarios.",
         "productSlugs": [
           "cicatrizante",
           "antiviral",
@@ -171,7 +177,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Ciclosporina A en concentraciones 0,2%, 0,5%, 1% y 2% con diluyente para preparación extemporánea."
+            "value": "Ciclosporina A + diluyente para preparación extemporánea."
           },
           {
             "label": "Indicaciones",
@@ -179,7 +185,32 @@
           },
           {
             "label": "Posología",
-            "value": "Instilar en el/los ojo/s afectado/s cada 12 h durante 15 días. Repetir Test de Schirmer y adecuar dosis según resultados. En tratamientos prolongados, usar la mínima dosis efectiva."
+            "value": "Instilar en el/los ojo/s afectado/s cada 12 horas durante 15 días. Repetir Test de Schirmer y adecuar dosis según resultados. En tratamientos prolongados, usar la mínima dosis efectiva."
+          }
+        ],
+        "focus": "Ojo seco / inmunomodulador",
+        "format": "Gotas de preparación extemporánea",
+        "presentation": "Frasco 1 con Ciclosporina A + frasco 2 con 5 ml de diluyente. Pack de 12 unidades.",
+        "variants": [
+          {
+            "concentration": "0,2%",
+            "bottle1": "10 mg de Ciclosporina A",
+            "bottle2": "Diluyente 5 ml"
+          },
+          {
+            "concentration": "0,5%",
+            "bottle1": "25 mg de Ciclosporina A",
+            "bottle2": "Diluyente 5 ml"
+          },
+          {
+            "concentration": "1%",
+            "bottle1": "50 mg de Ciclosporina A",
+            "bottle2": "Diluyente 5 ml"
+          },
+          {
+            "concentration": "2%",
+            "bottle1": "100 mg de Ciclosporina A",
+            "bottle2": "Diluyente 5 ml"
           }
         ]
       },
@@ -203,7 +234,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Neomicina, gentamicina, lidocaína, L-cistina, L-asparagina, L-glutamina, vitaminas A y D2 y excipientes."
+            "value": "Sulfato de neomicina 0,5 g - Sulfato de gentamicina 0,3 g - Clorhidrato de lidocaína 0,005 g - L-Cistina 0,6 g - L-Asparagina 0,22 g - L-Glutamina 0,4 g - Vitamina A (70000 UI/g) 0,64 g - Vitamina D2 (ergocalciferol 400000 UI/g) 0,082 g - Excipientes c.s.p. 100 g"
           },
           {
             "label": "Indicaciones",
@@ -211,9 +242,12 @@
           },
           {
             "label": "Posología",
-            "value": "Aplicar 0,5 cm de ungüento cada 6 h en el fondo del saco conjuntival del ojo afectado. Duración según criterio veterinario."
+            "value": "Aplicar 0,5 cm de ungüento cada 6 horas en el fondo del saco conjuntival del ojo afectado. Duración según criterio veterinario."
           }
-        ]
+        ],
+        "focus": "Regeneración corneal",
+        "format": "Ungüento oftálmico estéril",
+        "presentation": "Tubo de 5 g - Pack de 24 unidades."
       },
       {
         "slug": "cc-t",
@@ -235,7 +269,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Clorhidrato de clortetraciclina 1 g - Excipientes c.s.p. 100 g."
+            "value": "Clorhidrato de clortetraciclina 1 g - Excipientes c.s.p. 100 g"
           },
           {
             "label": "Indicaciones",
@@ -243,9 +277,12 @@
           },
           {
             "label": "Posología",
-            "value": "Aplicar una cantidad del tamaño de un grano de arroz en el saco conjuntival. Inicio: cada 2-3 h; reducir frecuencia al controlar la infección. No extender más de 15 días salvo criterio veterinario."
+            "value": "Aplicar una cantidad del tamaño de un grano de arroz en el saco conjuntival. Inicio: cada 2-3 horas; reducir frecuencia al controlar la infección. No extender más de 15 días salvo criterio veterinario."
           }
-        ]
+        ],
+        "focus": "Antibiótico en ungüento",
+        "format": "Ungüento oftálmico estéril",
+        "presentation": "Tubo de 5 g - Pack de 24 unidades."
       },
       {
         "slug": "isami",
@@ -267,7 +304,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Neomicina, ketoconazol micronizado, triamcinolona, vitamina A, vitamina D, lidocaína y excipientes."
+            "value": "Sulfato de neomicina 0,35 g - Ketoconazol micronizado 2 g - Acetónido de triamcinolona 0,1 g - Palmitato de vitamina A 150000 UI - Vitamina D 50000 UI - Clorhidrato de lidocaína 2 g - Excipientes c.s.p. 100 g"
           },
           {
             "label": "Indicaciones",
@@ -277,7 +314,10 @@
             "label": "Posología",
             "value": "Limpiar y secar la lesión; aplicar una capa fina sobre la superficie afectada y piel adyacente dos veces al día. Usar la menor dosis por el menor tiempo posible."
           }
-        ]
+        ],
+        "focus": "Dermatología veterinaria",
+        "format": "Crema dérmica",
+        "presentation": "Tubo de 15 g - Pack de 12 unidades / Tubo de 30 g - Pack de 6 unidades."
       },
       {
         "slug": "lubricell",
@@ -299,7 +339,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Carboximetilcelulosa 0,5 g - Excipientes c.s.p. 100 ml."
+            "value": "Carboximetilcelulosa 0,5 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -309,7 +349,10 @@
             "label": "Posología",
             "value": "1-2 gotas varias veces al día en el ojo afectado. Duración según criterio veterinario."
           }
-        ]
+        ],
+        "focus": "Lubricación ocular",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 15 ml - Pack de 24 unidades."
       },
       {
         "slug": "visufenicol",
@@ -331,7 +374,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Cloranfenicol hemisuccinato sódico, nafazolina, lidocaína, vitamina A palmitato y excipientes."
+            "value": "Cloranfenicol hemisuccinato sódico 1,304 g - Clorhidrato de nafazolina 0,065 g - Clorhidrato de lidocaína 0,0043 g - Palmitato de vitamina A 0,0367 g - Excipientes c.s.p. 100 g"
           },
           {
             "label": "Indicaciones",
@@ -339,9 +382,12 @@
           },
           {
             "label": "Posología",
-            "value": "Aplicar una fina capa de ungüento oftálmico cada 6 h en el saco conjuntival del ojo afectado."
+            "value": "Aplicar una fina capa de ungüento oftálmico cada 6 horas en el saco conjuntival del ojo afectado."
           }
-        ]
+        ],
+        "focus": "Antibiótico + regenerador epitelial",
+        "format": "Ungüento oftálmico estéril",
+        "presentation": "Tubo de 5 g - Pack de 24 unidades."
       },
       {
         "slug": "pinkeye-sin",
@@ -363,7 +409,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Gramicidina, neomicina, gentamicina, sulfato de zinc, proparacaína, nafazolina, difenhidramina, cristal violeta, EDTA y excipientes."
+            "value": "Gramicidina 0,0001 g - Sulfato de neomicina 0,500 g - Sulfato de gentamicina 0,500 g - Sulfato de zinc 0,250 g - Proparacaína 0,500 g - Clorhidrato de nafazolina 0,050 g - Clorhidrato de difenhidramina 0,001 g - Cristal violeta 0,050 g - EDTA disódico 0,010 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -371,9 +417,12 @@
           },
           {
             "label": "Posología",
-            "value": "Aplicar una vez cada 12 h."
+            "value": "Aplicar una vez cada 12 horas."
           }
-        ]
+        ],
+        "focus": "Grandes animales / sin corticoide",
+        "format": "Spray oftálmico",
+        "presentation": "Frasco con válvula dosificadora de 120 ml, equivalente a 600 dosis - Pack de 6 unidades."
       },
       {
         "slug": "pinkeye-con",
@@ -395,7 +444,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Gramicidina, neomicina, gentamicina, dexametasona, sulfato de zinc, proparacaína, nafazolina, difenhidramina, cristal violeta, EDTA y excipientes."
+            "value": "Gramicidina 0,0001 g - Sulfato de neomicina 0,500 g - Sulfato de gentamicina 0,500 g - Fosfato sódico de dexametasona-21 0,100 g - Sulfato de zinc 0,250 g - Proparacaína 0,500 g - Clorhidrato de nafazolina 0,050 g - Clorhidrato de difenhidramina 0,001 g - Cristal violeta 0,050 g - EDTA disódico 0,010 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -403,9 +452,12 @@
           },
           {
             "label": "Posología",
-            "value": "Aplicar una vez cada 12 h."
+            "value": "Aplicar una vez cada 12 horas."
           }
-        ]
+        ],
+        "focus": "Grandes animales / con corticoide",
+        "format": "Spray oftálmico",
+        "presentation": "Frasco con válvula dosificadora de 120 ml, equivalente a 600 dosis - Pack de 6 unidades."
       },
       {
         "slug": "tobra",
@@ -427,7 +479,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Sulfato de tobramicina 0,300 g - Clorhidrato de nafazolina 0,050 g - Excipientes c.s.p. 100 ml."
+            "value": "Sulfato de tobramicina 0,300 g - Clorhidrato de nafazolina 0,050 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -435,9 +487,12 @@
           },
           {
             "label": "Posología",
-            "value": "Ataque: 2 gotas cada 4 h durante 3 días en ambos ojos. Mantenimiento: 1 gota cada 6 h durante los 4 días siguientes."
+            "value": "Ataque: 2 gotas cada 4 horas durante 3 días en ambos ojos. Mantenimiento: 1 gota cada 6 horas durante los 4 días siguientes."
           }
-        ]
+        ],
+        "focus": "Antibiótico aminoglucósido",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 5 ml - Pack de 24 unidades."
       },
       {
         "slug": "tobra-d",
@@ -459,7 +514,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Sulfato de tobramicina, nafazolina, dexametasona-21-fosfato sódico y excipientes."
+            "value": "Sulfato de tobramicina 0,300 g - Clorhidrato de nafazolina 0,050 g - Fosfato sódico de dexametasona-21 0,100 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -467,9 +522,12 @@
           },
           {
             "label": "Posología",
-            "value": "1 gota cada 4 h en ambos ojos."
+            "value": "1 gota cada 4 horas en ambos ojos."
           }
-        ]
+        ],
+        "focus": "Antibiótico + corticoide",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 5 ml - Pack de 24 unidades."
       },
       {
         "slug": "gentamicina",
@@ -491,7 +549,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Sulfato de gentamicina 0,300 g - Clorhidrato de nafazolina 0,050 g - Excipientes c.s.p. 100 ml."
+            "value": "Sulfato de gentamicina 0,300 g - Clorhidrato de nafazolina 0,050 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -501,7 +559,10 @@
             "label": "Posología",
             "value": "1-2 gotas en ambos ojos, 2-4 veces por día."
           }
-        ]
+        ],
+        "focus": "Antibiótico + descongestivo",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 10 ml - Pack de 24 unidades."
       },
       {
         "slug": "ofloxacina",
@@ -523,7 +584,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Ofloxacina 0,3 g - Ácido hialurónico 0,3 g - Excipientes c.s.p. 100 ml."
+            "value": "Ofloxacina 0,3 g - Ácido hialurónico 0,3 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -531,16 +592,19 @@
           },
           {
             "label": "Posología",
-            "value": "En úlceras corneales: 1-2 gotas cada 2 h los días 1-2; cada 4 h días 3-7; luego cada 6 h. Ataque: 1 gota cada 4 h. Mantenimiento: 1 gota cada 6 h."
+            "value": "En úlceras corneales: 1-2 gotas cada 2 horas los días 1-2; cada 4 horas días 3-7; luego cada 6 horas. Ataque: 1 gota cada 4 horas. Mantenimiento: 1 gota cada 6 horas."
           }
-        ]
+        ],
+        "focus": "Antibiótico quinolona + ácido hialurónico",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 5 ml - Pack de 24 unidades."
       },
       {
         "slug": "antibacteriano-sin",
         "shortName": "AB",
         "name": "Antibacteriano sin corticoide",
         "category": "Antibacteriano",
-        "description": "Solución antibacteriana sin corticoide para protocolos oftálmicos profesionales.",
+        "description": "Solución antibiótica y descongestiva sin corticoide.",
         "imageAlt": "Foto del producto Antibacteriano sin corticoide",
         "species": [
           "Caninos",
@@ -551,21 +615,24 @@
         "details": [
           {
             "label": "Descripción",
-            "value": "Producto oftálmico antibacteriano sin corticoide para uso bajo criterio veterinario."
+            "value": "Antibiótico y descongestivo para uso oftálmico, sin corticoide."
           },
           {
             "label": "Fórmula",
-            "value": "Consultar fórmula específica en vademécum o ficha técnica del producto."
+            "value": "Cloranfenicol hemisuccinato sódico 1,370 g - Clorhidrato de nafazolina 0,050 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
-            "value": "Protocolos antibacterianos oftálmicos indicados por el profesional veterinario."
+            "value": "Infecciones del segmento anterior del ojo, vías lagrimales y piel adyacente. Conjuntivitis, queratoconjuntivitis, blefaritis, episcleritis, iritis y uveítis."
           },
           {
             "label": "Posología",
-            "value": "Según criterio veterinario y ficha técnica vigente."
+            "value": "2 gotas cada 6 horas en ambos ojos."
           }
-        ]
+        ],
+        "focus": "Antibacteriano sin corticoide",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 10 ml - Pack de 24 unidades."
       },
       {
         "slug": "antibacteriano-con",
@@ -587,7 +654,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Gramicidina, neomicina, hidrocortisona, nafazolina, polimixina B, EDTA disódico y excipientes."
+            "value": "Sulfato de gramicidina 0,001 g - Sulfato de neomicina 0,500 g - Hidrocortisona 0,500 g - Clorhidrato de nafazolina 0,050 g - Sulfato de polimixina B 100000 UI - EDTA disódico 0,010 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -595,9 +662,12 @@
           },
           {
             "label": "Posología",
-            "value": "Según criterio médico y diagnóstico. Dosis orientativa: 2 gotas cada 6 h en ambos ojos."
+            "value": "Según criterio médico y diagnóstico. Dosis orientativa: 2 gotas cada 6 horas en ambos ojos."
           }
-        ]
+        ],
+        "focus": "Antibacteriano con corticoide",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 10 ml - Pack de 24 unidades."
       },
       {
         "slug": "antialergico",
@@ -619,7 +689,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Hidrocortisona, difenhidramina, nafazolina, polimixina B y excipientes."
+            "value": "Hidrocortisona 0,250 g - Clorhidrato de difenhidramina 0,001 g - Clorhidrato de nafazolina 0,050 g - Sulfato de polimixina B 100000 UI - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -627,9 +697,12 @@
           },
           {
             "label": "Posología",
-            "value": "1 gota cada 6 h en ambos ojos."
+            "value": "1 gota cada 6 horas en ambos ojos."
           }
-        ]
+        ],
+        "focus": "Antialérgico / antiinflamatorio",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 10 ml - Pack de 24 unidades."
       },
       {
         "slug": "antiviral",
@@ -651,7 +724,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Idoxuridina 120 mg - Excipientes c.s.p. 100 ml."
+            "value": "Idoxuridina 120 mg - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -661,7 +734,10 @@
             "label": "Posología",
             "value": "Instilar 1-2 gotas cada 2-3 horas."
           }
-        ]
+        ],
+        "focus": "Antiviral ocular",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 10 ml - Pack de 24 unidades."
       },
       {
         "slug": "prednisolona",
@@ -683,7 +759,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Acetato de prednisolona 1000 mg - Clorhidrato de fenilefrina 120 mg - Excipientes c.s.p. 100 ml."
+            "value": "Acetato de prednisolona 1000 mg - Clorhidrato de fenilefrina 120 mg - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -691,9 +767,12 @@
           },
           {
             "label": "Posología",
-            "value": "Aplicar 1-2 gotas 2-4 veces por día en el saco conjuntival. Las primeras 24 h puede aumentarse a 2 gotas por hora; reducir gradualmente según respuesta."
+            "value": "Aplicar 1-2 gotas 2-4 veces por día en el saco conjuntival. Las primeras 24 horas puede aumentarse a 2 gotas por hora; reducir gradualmente según respuesta."
           }
-        ]
+        ],
+        "focus": "Antiinflamatorio corticoide",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 5 ml - Pack de 24 unidades."
       },
       {
         "slug": "atropina",
@@ -715,7 +794,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Sulfato de atropina 1,00 g - Excipientes c.s.p. 100 ml."
+            "value": "Sulfato de atropina 1,00 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -723,9 +802,12 @@
           },
           {
             "label": "Posología",
-            "value": "Mydriasis: 1 gota. Uveítis moderada: 1-2 gotas cada 24 h. Uveítis severa: 1 gota hasta 4 veces por día."
+            "value": "Midriasis: 1 gota. Uveítis moderada: 1-2 gotas cada 24 horas. Uveítis severa: 1 gota hasta 4 veces por día."
           }
-        ]
+        ],
+        "focus": "Midriático / ciclopléjico",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 5 ml - Pack de 24 unidades."
       },
       {
         "slug": "glaucovet",
@@ -747,7 +829,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Clorhidrato de pilocarpina 1 g - Excipientes c.s.p. 100 ml."
+            "value": "Clorhidrato de pilocarpina 1 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -755,9 +837,12 @@
           },
           {
             "label": "Posología",
-            "value": "Glaucoma de ángulo abierto: 1 gota cada 6 h de por vida. Ángulo cerrado: 1 gota cada 15 min las primeras 4 h; luego cada 2 h el primer día y cada 6 h los días siguientes."
+            "value": "Glaucoma de ángulo abierto: 1 gota cada 6 horas de por vida. Ángulo cerrado: 1 gota cada 15 minutos las primeras 4 horas; luego cada 2 horas el primer día y cada 6 horas los días siguientes."
           }
-        ]
+        ],
+        "focus": "Antiglaucomatoso",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 10 ml - Pack de 24 unidades."
       },
       {
         "slug": "paracataratas",
@@ -779,7 +864,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Ioduro de potasio 0,150 g - Ioduro de sodio 0,150 g - Excipientes c.s.p. 100 ml."
+            "value": "Ioduro de potasio 0,150 g - Ioduro de sodio 0,150 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -787,9 +872,12 @@
           },
           {
             "label": "Posología",
-            "value": "Luego de la dosis de ataque indicada por el veterinario, 1 gota cada 8 h en ambos ojos; tratamiento de por vida."
+            "value": "Luego de la dosis de ataque indicada por el veterinario, 1 gota cada 8 horas en ambos ojos; tratamiento de por vida."
           }
-        ]
+        ],
+        "focus": "Soporte del cristalino",
+        "format": "Solución oftálmica estéril",
+        "presentation": "Frasco gotero de 10 ml - Pack de 24 unidades."
       },
       {
         "slug": "vistasedan",
@@ -811,7 +899,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Clorhidrato de nafazolina 0,050 g - Ácido bórico 0,050 g - Borato de sodio 0,050 g - Excipientes c.s.p. 100 ml."
+            "value": "Clorhidrato de nafazolina 0,050 g - Ácido bórico 0,050 g - Borato de sodio 0,050 g - Excipientes c.s.p. 100 ml"
           },
           {
             "label": "Indicaciones",
@@ -821,7 +909,10 @@
             "label": "Posología",
             "value": "Instilar continuamente sobre el ojo desde el ángulo nasal hacia el auricular."
           }
-        ]
+        ],
+        "focus": "Lavado ocular",
+        "format": "Solución para lavado ocular",
+        "presentation": "Frasco lavador de 100 ml - Pack de 6 unidades."
       },
       {
         "slug": "test-schirmer",
@@ -843,7 +934,7 @@
           },
           {
             "label": "Fórmula",
-            "value": "Tiras diagnósticas estériles."
+            "value": "Tiras diagnósticas estériles para evaluación de producción lagrimal."
           },
           {
             "label": "Indicaciones",
@@ -853,7 +944,10 @@
             "label": "Posología",
             "value": "Uso diagnóstico según técnica profesional de Test de Schirmer."
           }
-        ]
+        ],
+        "focus": "Diagnóstico de ojo seco",
+        "format": "Tiras diagnósticas",
+        "presentation": "Sobre medido con 20 unidades estériles. Pack de 6 sobres."
       }
     ],
     "detailPage": {
@@ -864,25 +958,105 @@
       "component": "Componente",
       "detail": "Detalle",
       "notFoundTitle": "Producto no encontrado",
-      "notFoundDescription": "La ficha solicitada no está disponible en el catálogo."
+      "notFoundDescription": "La ficha solicitada no está disponible en el catálogo.",
+      "summaryTitle": "Resumen técnico",
+      "technicalSheet": "Ficha técnica",
+      "presentation": "Presentación",
+      "noFormula": "Consultar composición en ficha técnica vigente.",
+      "variantConcentration": "Concentración",
+      "variantBottle1": "Frasco 1",
+      "variantBottle2": "Frasco 2",
+      "variantPack": "Pack",
+      "variantPackValue": "12 unidades",
+      "ciclocellVariantsTitle": "Concentraciones y presentación"
+    },
+    "metaLabels": {
+      "focus": "Uso principal",
+      "format": "Forma",
+      "presentation": "Presentación"
     }
   },
   "professionalArea": {
     "eyebrow": "Área profesional",
-    "title": "Información técnica para la práctica profesional",
-    "description": "Acceso a documentación, respaldo terapéutico y material de consulta para integrar nuestras soluciones con criterio profesional en pequeños y grandes animales.",
-    "cta": "Solicitar acceso",
+    "title": "Información técnica y consultas profesionales",
+    "description": "Fichas, presentaciones y orientación comercial para veterinarios, clínicas, distribuidores e instituciones.",
+    "cta": "Enviar consulta",
     "resources": [
-      "Fichas técnicas y bibliografía de respaldo",
-      "Capacitaciones para equipos veterinarios",
-      "Acompañamiento en protocolos terapéuticos",
-      "Canal directo para consultas profesionales e institucionales"
+      "Información técnica de productos y presentaciones",
+      "Consultas sobre disponibilidad por país o zona",
+      "Orientación para clínicas, veterinarias e instituciones",
+      "Derivación comercial para distribuidores y comercio exterior"
     ]
+  },
+  "distributors": {
+    "eyebrow": "Red comercial",
+    "title": "Distribuidores por país y zona",
+    "description": "Encontrá el contacto correspondiente para consultar disponibilidad, presentaciones y acceso a productos LOVE en tu región.",
+    "zoneCount": "{{count}} zonas",
+    "labels": {
+      "country": "País",
+      "available": "Con distribuidor",
+      "askAvailability": "Consultar",
+      "emptyZone": "Estamos actualizando la información de esta zona. Contactanos y te indicamos el distribuidor correspondiente.",
+      "contactCta": "Consultar distribuidor",
+      "website": "Sitio web"
+    },
+    "export": {
+      "eyebrow": "Comercio exterior",
+      "title": "Distribución y representación comercial",
+      "description": "Para consultas sobre incorporación de productos LOVE, disponibilidad internacional o cobertura de nuevos territorios, nuestro equipo de comercio exterior puede orientar el contacto correspondiente.",
+      "cta": "Consultar por distribución"
+    }
+  },
+  "export": {
+    "eyebrow": "Comercio exterior",
+    "title": "Sumá oftalmología veterinaria a tu mercado",
+    "description": "LOVE Sudamericana desarrolla una línea especializada para distribuidores, importadores y empresas veterinarias que buscan incorporar productos oftálmicos con foco profesional.",
+    "primaryCta": "Quiero distribuir LOVE",
+    "secondaryCta": "Ver distribuidores",
+    "contactBox": {
+      "eyebrow": "Consulta comercial",
+      "title": "Abrí la conversación",
+      "description": "Contanos desde dónde operás y qué tipo de canal tenés. Con eso podemos orientar el primer intercambio.",
+      "items": [
+        "País o zona de interés",
+        "Empresa y tipo de canal",
+        "Productos o líneas de interés"
+      ],
+      "cta": "Iniciar contacto"
+    },
+    "highlights": {
+      "items": [
+        {
+          "title": "Portfolio especializado",
+          "description": "Medicamentos, materiales y productos oftálmicos organizados por indicación."
+        },
+        {
+          "title": "Pequeños y grandes animales",
+          "description": "Líneas para clínicas veterinarias, distribuidores de campo y canales productivos."
+        },
+        {
+          "title": "Acompañamiento comercial",
+          "description": "Información de productos, presentaciones y disponibilidad para ordenar la incorporación."
+        },
+        {
+          "title": "Conversación por territorio",
+          "description": "Cada consulta se trabaja según país, zona de cobertura y tipo de canal."
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "Representación",
+      "title": "Pensado para distribuidores, importadores y empresas veterinarias",
+      "description": "Si tu empresa ya trabaja con el canal veterinario y quiere consultar por distribución, representación o incorporación de productos LOVE, podés escribirnos directamente.",
+      "quote": "La conversación inicial sirve para detectar oportunidades reales: mercado, cobertura, canal y productos con mejor encaje.",
+      "cta": "Hablar con comercio exterior"
+    }
   },
   "contact": {
     "eyebrow": "Contacto",
-    "title": "Hablemos sobre tu práctica profesional",
-    "description": "Completá el formulario y nuestro equipo se pondrá en contacto para asesorarte sobre productos oftálmicos veterinarios, documentación técnica, disponibilidad y acceso profesional.",
+    "title": "Consultas y disponibilidad",
+    "description": "Completá el formulario y nuestro equipo se pondrá en contacto por información técnica, stock, distribución o acceso a materiales.",
     "email": "contacto@lovesudamericana.com",
     "region": "Atención regional para Sudamérica",
     "fields": {
@@ -890,9 +1064,18 @@
       "lastName": "Apellido",
       "email": "Email profesional",
       "clinic": "Institución o establecimiento",
-      "message": "Mensaje"
+      "message": "Mensaje",
+      "website": "Sitio web"
     },
-    "submit": "Enviar consulta"
+    "submit": "Enviar consulta",
+    "subject": "Consulta desde la web LOVE",
+    "subjectFallback": "Consulta",
+    "mailLabels": {
+      "name": "Nombre",
+      "email": "Email",
+      "organization": "Institución o establecimiento",
+      "message": "Mensaje"
+    }
   },
   "footer": {
     "description": "Laboratorio farmacéutico veterinario con planta exclusiva para oftalmología animal.",

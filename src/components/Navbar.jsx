@@ -4,9 +4,9 @@ import LanguageSwitcher from './LanguageSwitcher'
 
 const navItems = [
   { labelKey: 'nav.home', href: '/#inicio' },
-  { labelKey: 'nav.about', href: '/#nosotros' },
   { labelKey: 'nav.products', href: '/productos' },
-  { labelKey: 'nav.professionalArea', href: '/#area-profesional' },
+  { labelKey: 'nav.distributors', href: '/distribuidores' },
+  { labelKey: 'nav.export', href: '/comercio-exterior' },
   { labelKey: 'nav.contact', href: '/#contacto' },
 ]
 
@@ -33,7 +33,7 @@ function Navbar() {
             </span>
           </a>
 
-          <div className="hidden items-center gap-8 lg:flex">
+          <div className="hidden items-center gap-5 xl:gap-8 lg:flex">
             {navItems.map((item) => (
               <a
                 key={item.href}
@@ -47,12 +47,6 @@ function Navbar() {
 
           <div className="hidden items-center gap-3 md:flex">
             <LanguageSwitcher />
-            <a
-              href="/#contacto"
-              className="rounded-full bg-[#003F7D] px-5 py-3 text-sm font-semibold text-[#FFFFFF] shadow-lg shadow-[#003F7D]/20 transition duration-300 hover:-translate-y-0.5 hover:bg-[#002F63] hover:shadow-xl hover:shadow-[#003F7D]/25"
-            >
-              {t('nav.cta')}
-            </a>
           </div>
         </div>
 

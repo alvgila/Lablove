@@ -39,6 +39,7 @@ function ProductCatalogPage() {
     cta: t('products.cta'),
     imagePlaceholder: t('products.imagePlaceholder'),
     speciesLabel: t('products.speciesLabel'),
+    animalGroups: t('products.animalGroups', { returnObjects: true }),
   }
 
   return (

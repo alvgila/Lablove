@@ -1,13 +1,15 @@
 {
   "brand": {
     "name": "LOVE Sudamericana",
-    "tagline": "Veterinary pharmaceutical laboratory",
+    "tagline": "Leader in veterinary ophthalmology",
     "aria": "LOVE Sudamericana"
   },
   "nav": {
     "home": "Home",
     "about": "About",
     "products": "Products",
+    "distributors": "Distributors",
+    "export": "Foreign trade",
     "professionalArea": "Professional area",
     "contact": "Contact",
     "cta": "Request consultation"
@@ -19,53 +21,57 @@
   },
   "hero": {
     "eyebrow": "More than 70 years in veterinary ophthalmology",
-    "title": "Innovation in veterinary ophthalmology",
-    "description": "LOVE Sudamericana develops ophthalmic solutions for veterinary use, designed to support professionals in the treatment and ocular care of small and large animals.",
+    "title": "Ophthalmic medicines for veterinary use",
+    "description": "LOVE Sudamericana formulates and manufactures products for ocular care in small and large animals, with a plant dedicated exclusively to animal ophthalmology.",
     "primaryCta": "View products",
     "secondaryCta": "Professional area",
     "imageAlt": "Veterinary professional examining a dog's eye",
     "catImageAlt": "Veterinary ocular evaluation in a feline",
     "horseImageAlt": "Veterinary ocular evaluation in an equine",
     "slideButton": "View banner image {{number}}",
-    "cardTitle": "From development to ocular care",
-    "cardDescription": "Pharmaceutical solutions designed to support veterinary practice in small and large animals."
+    "cardTitle": "Specialists in animal ocular health",
+    "cardDescription": "From clinics to the field, solutions for every ocular need."
   },
   "about": {
     "eyebrow": "About",
-    "title": "Experience, specialization, and therapeutic support",
+    "title": "Ophthalmic specialization with regional reach",
     "paragraphs": [
-      "We are a company with more than 70 years of accumulated experience in the development, experimentation, and manufacturing of veterinary ophthalmology medicines.",
-      "Since our beginnings, we have maintained a vocation for leadership and therapeutic support for veterinary professionals, with a model plant dedicated exclusively to animal ophthalmology.",
-      "Our clinical and therapeutic experience positions us as a reference for universities, associations, and organizations connected to veterinary health."
+      "We develop and manufacture veterinary ophthalmic medicines with a line designed for small animals, large animals, and production settings.",
+      "We work with a model plant dedicated exclusively to animal ophthalmology and processes aligned with international standards.",
+      "Our regional presence allows us to respond to different clinical, sanitary, and commercial realities across South America."
     ],
     "stats": [
       {
-        "value": "+70",
-        "label": "years of experience in veterinary ophthalmology"
+        "value": "+12",
+        "label": "countries with commercial and technical presence"
       },
       {
         "value": "100%",
-        "label": "plant dedicated exclusively to ophthalmology"
+        "label": "plant dedicated to animal ophthalmology"
       },
       {
         "value": "INT",
-        "label": "development aligned with international standards"
+        "label": "processes aligned with international standards"
       }
     ]
   },
   "products": {
     "eyebrow": "Products",
     "title": "Veterinary ophthalmic portfolio",
-    "homeTitle": "Ophthalmic solutions for every need",
-    "homeDescription": "The LOVE portfolio is organized to support professional consultation according to patient type and veterinary use context.",
-    "viewAll": "View all products",
-    "categoryCta": "View products",
+    "homeTitle": "Ophthalmic solutions for every veterinary challenge",
+    "homeDescription": "A specialized portfolio to support clinical and production practice: lubrication, infections, inflammation, hygiene, diagnostics, and support therapies for small and large animals.",
+    "viewAll": "View full catalog",
+    "categoryCta": "Explore line",
     "catalogEyebrow": "Product catalog",
-    "catalogTitle": "Ophthalmic solutions for veterinary practice",
-    "catalogDescription": "Explore the complete portfolio of veterinary ophthalmic solutions, materials, and products from LOVE Sudamericana.",
-    "cta": "View technical sheet",
+    "catalogTitle": "Ophthalmic catalog for veterinary practice",
+    "catalogDescription": "Explore the complete portfolio of medicines, materials, and ophthalmic products from LOVE Sudamericana.",
+    "cta": "View full sheet",
     "imagePlaceholder": "Product photo",
     "speciesLabel": "Suggested species",
+    "animalGroups": {
+      "small": "Small animals",
+      "large": "Large animals"
+    },
     "categories": [
       {
         "id": "lubricantes-oculares",
@@ -73,7 +79,7 @@
         "icon": "lubricants",
         "title": "Ocular lubricants",
         "catalogTitle": "Ocular lubricants",
-        "description": "Hydration, lubrication, and comfort for the ocular surface.",
+        "description": "Hydration, comfort, and tear film support for daily ocular care.",
         "productSlugs": [
           "lubricell",
           "ciclocell"
@@ -85,7 +91,7 @@
         "icon": "antibiotics",
         "title": "Ophthalmic antibiotics",
         "catalogTitle": "Ophthalmic antibiotics",
-        "description": "Solutions for professional protocols addressing ocular infections.",
+        "description": "Solutions and ointments to support the management of ocular infections.",
         "productSlugs": [
           "visufenicol",
           "pinkeye-sin",
@@ -102,7 +108,7 @@
         "icon": "antiInflammatory",
         "title": "Ophthalmic anti-inflammatories",
         "catalogTitle": "Ophthalmic anti-inflammatories",
-        "description": "Products to support professional management of ocular inflammation.",
+        "description": "Options for managing inflammation, congestion, and combined conditions.",
         "productSlugs": [
           "prednisolona",
           "tobra-d",
@@ -117,7 +123,7 @@
         "icon": "hygiene",
         "title": "Ocular hygiene",
         "catalogTitle": "Ocular hygiene",
-        "description": "Cleaning and preparation of the ocular surface before or during professional care.",
+        "description": "Preparation, washing, and care of the ocular surface before or during attention.",
         "productSlugs": [
           "vistasedan"
         ]
@@ -126,9 +132,9 @@
         "id": "diagnostico-oftalmico",
         "href": "/productos#diagnostico-oftalmico",
         "icon": "diagnostics",
-        "title": "Diagnostic solutions",
-        "catalogTitle": "Diagnostic solutions",
-        "description": "Materials to evaluate ocular parameters and guide professional decisions.",
+        "title": "Ophthalmic diagnostics",
+        "catalogTitle": "Ophthalmic diagnostics",
+        "description": "Practical tools to evaluate ocular parameters and guide clinical decisions.",
         "productSlugs": [
           "test-schirmer"
         ]
@@ -139,7 +145,7 @@
         "icon": "complementary",
         "title": "Complementary treatments",
         "catalogTitle": "Complementary treatments",
-        "description": "Specific therapies to complement veterinary ophthalmic protocols.",
+        "description": "Specific therapies to reinforce veterinary ophthalmic protocols.",
         "productSlugs": [
           "cicatrizante",
           "antiviral",
@@ -171,7 +177,7 @@
           },
           {
             "label": "Formula",
-            "value": "Cyclosporine A 0.2%, 0.5%, 1% and 2% with diluent for extemporaneous preparation."
+            "value": "Cyclosporine A + diluent for extemporaneous preparation."
           },
           {
             "label": "Indications",
@@ -179,7 +185,32 @@
           },
           {
             "label": "Dosage",
-            "value": "Instill in affected eye(s) every 12 h for 15 days. Repeat Schirmer Test and adjust dose according to results."
+            "value": "Instill in affected eye(s) every 12 hours for 15 days. Repeat Schirmer Test and adjust dose according to results."
+          }
+        ],
+        "focus": "Dry eye / immunomodulator",
+        "format": "Extemporaneous eye drops",
+        "presentation": "Bottle 1 with Cyclosporine A + bottle 2 with 5 ml diluent. Pack of 12 units.",
+        "variants": [
+          {
+            "concentration": "0.2%",
+            "bottle1": "10 mg Cyclosporine A",
+            "bottle2": "Diluent 5 ml"
+          },
+          {
+            "concentration": "0.5%",
+            "bottle1": "25 mg Cyclosporine A",
+            "bottle2": "Diluent 5 ml"
+          },
+          {
+            "concentration": "1%",
+            "bottle1": "50 mg Cyclosporine A",
+            "bottle2": "Diluent 5 ml"
+          },
+          {
+            "concentration": "2%",
+            "bottle1": "100 mg Cyclosporine A",
+            "bottle2": "Diluent 5 ml"
           }
         ]
       },
@@ -203,7 +234,7 @@
           },
           {
             "label": "Formula",
-            "value": "Neomycin, gentamicin, lidocaine, L-cystine, L-asparagine, L-glutamine, vitamins A and D2 and excipients."
+            "value": "Neomycin sulfate 0.5 g - Gentamicin sulfate 0.3 g - Lidocaine hydrochloride 0.005 g - L-Cystine 0.6 g - L-Asparagine 0.22 g - L-Glutamine 0.4 g - Vitamin A (70000 UI/g) 0.64 g - Vitamin D2 (ergocalciferol 400000 UI/g) 0.082 g - Excipients q.s. 100 g"
           },
           {
             "label": "Indications",
@@ -211,9 +242,12 @@
           },
           {
             "label": "Dosage",
-            "value": "Apply 0.5 cm of ointment every 6 h in the conjunctival sac of the affected eye. Duration according to veterinary discretion."
+            "value": "Apply 0.5 cm of ointment every 6 hours in the conjunctival sac of the affected eye. Duration according to veterinary discretion."
           }
-        ]
+        ],
+        "focus": "Corneal repair support",
+        "format": "Sterile ophthalmic ointment",
+        "presentation": "5 g tube - Pack of 24 units."
       },
       {
         "slug": "cc-t",
@@ -235,7 +269,7 @@
           },
           {
             "label": "Formula",
-            "value": "Chlortetracycline hydrochloride 1 g - Excipients q.s. 100 g."
+            "value": "Chlortetracycline hydrochloride 1 g - Excipients q.s. 100 g"
           },
           {
             "label": "Indications",
@@ -243,9 +277,12 @@
           },
           {
             "label": "Dosage",
-            "value": "Apply a rice-grain sized amount in the conjunctival sac. Start every 2-3 h, then reduce frequency once controlled."
+            "value": "Apply a rice-grain sized amount in the conjunctival sac. Start every 2-3 hours, then reduce frequency once controlled."
           }
-        ]
+        ],
+        "focus": "Antibiotic ointment",
+        "format": "Sterile ophthalmic ointment",
+        "presentation": "5 g tube - Pack of 24 units."
       },
       {
         "slug": "isami",
@@ -267,7 +304,7 @@
           },
           {
             "label": "Formula",
-            "value": "Neomycin, micronized ketoconazole, triamcinolone, vitamin A, vitamin D, lidocaine and excipients."
+            "value": "Neomycin sulfate 0.35 g - Micronized ketoconazole 2 g - Triamcinolone acetonide 0.1 g - Vitamin A palmitate 150000 UI - Vitamin D 50000 UI - Lidocaine hydrochloride 2 g - Excipients q.s. 100 g"
           },
           {
             "label": "Indications",
@@ -277,7 +314,10 @@
             "label": "Dosage",
             "value": "Clean and dry the lesion; apply a thin layer over the affected surface and adjacent skin twice daily."
           }
-        ]
+        ],
+        "focus": "Veterinary dermatology",
+        "format": "Dermal cream",
+        "presentation": "15 g tube - Pack of 12 units / 30 g tube - Pack of 6 units."
       },
       {
         "slug": "lubricell",
@@ -299,7 +339,7 @@
           },
           {
             "label": "Formula",
-            "value": "Carboxymethylcellulose 0.5 g - Excipients q.s. 100 ml."
+            "value": "Carboxymethylcellulose 0.5 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -309,7 +349,10 @@
             "label": "Dosage",
             "value": "1-2 drops several times daily in the affected eye. Duration according to veterinary advice."
           }
-        ]
+        ],
+        "focus": "Ocular lubrication",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "15 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "visufenicol",
@@ -331,7 +374,7 @@
           },
           {
             "label": "Formula",
-            "value": "Chloramphenicol sodium hemisuccinate, naphazoline, lidocaine, vitamin A palmitate and excipients."
+            "value": "Chloramphenicol sodium hemisuccinate 1.304 g - Naphazoline hydrochloride 0.065 g - Lidocaine hydrochloride 0.0043 g - Vitamin A palmitate 0.0367 g - Excipients q.s. 100 g"
           },
           {
             "label": "Indications",
@@ -339,9 +382,12 @@
           },
           {
             "label": "Dosage",
-            "value": "Apply a thin layer of ophthalmic ointment every 6 h into the conjunctival sac of the affected eye."
+            "value": "Apply a thin layer of ophthalmic ointment every 6 hours into the conjunctival sac of the affected eye."
           }
-        ]
+        ],
+        "focus": "Antibiotic + epithelial support",
+        "format": "Sterile ophthalmic ointment",
+        "presentation": "5 g tube - Pack of 24 units."
       },
       {
         "slug": "pinkeye-sin",
@@ -363,7 +409,7 @@
           },
           {
             "label": "Formula",
-            "value": "Gramicidin, neomycin, gentamicin, zinc sulfate, proparacaine, naphazoline, diphenhydramine, crystal violet, EDTA and excipients."
+            "value": "Gramicidin 0.0001 g - Neomycin sulfate 0.500 g - Gentamicin sulfate 0.500 g - Zinc sulfate 0.250 g - Proparacaine 0.500 g - Naphazoline hydrochloride 0.050 g - Diphenhydramine hydrochloride 0.001 g - Violet crystal 0.050 g - Disodium EDTA 0.010 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -371,9 +417,12 @@
           },
           {
             "label": "Dosage",
-            "value": "Apply once every 12 h."
+            "value": "Apply once every 12 hours."
           }
-        ]
+        ],
+        "focus": "Large animals / no steroid",
+        "format": "Ophthalmic spray",
+        "presentation": "120 ml bottle with dosing valve, equivalent to 600 doses - Pack of 6 units."
       },
       {
         "slug": "pinkeye-con",
@@ -395,7 +444,7 @@
           },
           {
             "label": "Formula",
-            "value": "Gramicidin, neomycin, gentamicin, dexamethasone, zinc sulfate, proparacaine, naphazoline, diphenhydramine, crystal violet, EDTA and excipients."
+            "value": "Gramicidin 0.0001 g - Neomycin sulfate 0.500 g - Gentamicin sulfate 0.500 g - Dexamethasone-21-sodium phosphate 0.100 g - Zinc sulfate 0.250 g - Proparacaine 0.500 g - Naphazoline hydrochloride 0.050 g - Diphenhydramine hydrochloride 0.001 g - Violet crystal 0.050 g - Disodium EDTA 0.010 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -403,9 +452,12 @@
           },
           {
             "label": "Dosage",
-            "value": "Apply once every 12 h."
+            "value": "Apply once every 12 hours."
           }
-        ]
+        ],
+        "focus": "Large animals / with steroid",
+        "format": "Ophthalmic spray",
+        "presentation": "120 ml bottle with dosing valve, equivalent to 600 doses - Pack of 6 units."
       },
       {
         "slug": "tobra",
@@ -427,7 +479,7 @@
           },
           {
             "label": "Formula",
-            "value": "Tobramycin sulfate 0.300 g - Naphazoline hydrochloride 0.050 g - Excipients q.s. 100 ml."
+            "value": "Tobramycin sulfate 0.300 g - Naphazoline hydrochloride 0.050 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -435,9 +487,12 @@
           },
           {
             "label": "Dosage",
-            "value": "Attack: 2 drops every 4 h for 3 days in both eyes. Maintenance: 1 drop every 6 h for the next 4 days."
+            "value": "Attack: 2 drops every 4 hours for 3 days in both eyes. Maintenance: 1 drop every 6 hours for the next 4 days."
           }
-        ]
+        ],
+        "focus": "Aminoglycoside antibiotic",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "5 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "tobra-d",
@@ -459,7 +514,7 @@
           },
           {
             "label": "Formula",
-            "value": "Tobramycin sulfate, naphazoline, dexamethasone sodium phosphate and excipients."
+            "value": "Tobramycin sulfate 0.300 g - Naphazoline hydrochloride 0.050 g - Dexamethasone-21-phosphate sodium 0.100 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -467,9 +522,12 @@
           },
           {
             "label": "Dosage",
-            "value": "1 drop every 4 h in both eyes."
+            "value": "1 drop every 4 hours in both eyes."
           }
-        ]
+        ],
+        "focus": "Antibiotic + corticosteroid",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "5 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "gentamicina",
@@ -491,7 +549,7 @@
           },
           {
             "label": "Formula",
-            "value": "Gentamicin sulfate 0.300 g - Naphazoline hydrochloride 0.050 g - Excipients q.s. 100 ml."
+            "value": "Gentamicin sulfate 0.300 g - Naphazoline hydrochloride 0.050 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -501,7 +559,10 @@
             "label": "Dosage",
             "value": "1-2 drops in both eyes, 2-4 times daily."
           }
-        ]
+        ],
+        "focus": "Antibiotic + decongestant",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "10 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "ofloxacina",
@@ -523,7 +584,7 @@
           },
           {
             "label": "Formula",
-            "value": "Ofloxacin 0.3 g - Hyaluronic Acid 0.3 g - Excipients q.s. 100 ml."
+            "value": "Ofloxacin 0.3 g - Hyaluronic acid 0.3 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -531,16 +592,19 @@
           },
           {
             "label": "Dosage",
-            "value": "Corneal ulcers: 1-2 drops every 2 h days 1-2, every 4 h days 3-7, then every 6 h. Attack: 1 drop every 4 h; maintenance: every 6 h."
+            "value": "Corneal ulcers: 1-2 drops every 2 hours days 1-2, every 4 hours days 3-7, then every 6 hours. Attack: 1 drop every 4 hours; maintenance: every 6 hours."
           }
-        ]
+        ],
+        "focus": "Quinolone antibiotic + hyaluronic acid",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "5 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "antibacteriano-sin",
         "shortName": "AB",
         "name": "Antibacterial without corticosteroid",
         "category": "Antibacterial",
-        "description": "Antibacterial ophthalmic solution without corticosteroid for professional protocols.",
+        "description": "Antibiotic and decongestant ophthalmic solution without corticosteroid.",
         "imageAlt": "Antibacterial without corticosteroid product photo",
         "species": [
           "Canine",
@@ -551,21 +615,24 @@
         "details": [
           {
             "label": "Description",
-            "value": "Antibacterial ophthalmic solution without corticosteroid for professional protocols."
+            "value": "Antibiotic and decongestant ophthalmic solution without corticosteroid."
           },
           {
             "label": "Formula",
-            "value": "Refer to the product technical sheet for the specific formula."
+            "value": "Chloramphenicol sodium hemisuccinate 1.370 g - Naphazoline hydrochloride 0.050 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
-            "value": "Ophthalmic antibacterial protocols indicated by the veterinary professional."
+            "value": "Infections in anterior segment of the eye, lacrimal ducts and adjacent skin. Conjunctivitis, keratoconjunctivitis, blepharitis, episcleritis, iritis and uveitis."
           },
           {
             "label": "Dosage",
-            "value": "According to veterinary criteria and current technical sheet."
+            "value": "2 drops every 6 hours in both eyes."
           }
-        ]
+        ],
+        "focus": "Antibacterial without steroid",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "10 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "antibacteriano-con",
@@ -587,7 +654,7 @@
           },
           {
             "label": "Formula",
-            "value": "Gramicidin, neomycin, hydrocortisone, naphazoline, polymyxin B, disodium EDTA and excipients."
+            "value": "Gramicidin sulfate 0.001 g - Neomycin sulfate 0.500 g - Hydrocortisone 0.500 g - Naphazoline hydrochloride 0.050 g - Polymyxin B sulfate 100000 IU - Disodium EDTA 0.010 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -595,9 +662,12 @@
           },
           {
             "label": "Dosage",
-            "value": "According to medical criteria and diagnosis. Indicative dose: 2 drops every 6 h in both eyes."
+            "value": "According to medical criteria and diagnosis. Indicative dose: 2 drops every 6 hours in both eyes."
           }
-        ]
+        ],
+        "focus": "Antibacterial with corticosteroid",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "10 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "antialergico",
@@ -619,7 +689,7 @@
           },
           {
             "label": "Formula",
-            "value": "Hydrocortisone, diphenhydramine, naphazoline, polymyxin B and excipients."
+            "value": "Hydrocortisone 0.250 g - Diphenhydramine hydrochloride 0.001 g - Naphazoline hydrochloride 0.050 g - Polymyxin B sulfate 100000 UI - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -627,9 +697,12 @@
           },
           {
             "label": "Dosage",
-            "value": "1 drop every 6 h in both eyes."
+            "value": "1 drop every 6 hours in both eyes."
           }
-        ]
+        ],
+        "focus": "Anti-allergic / anti-inflammatory",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "10 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "antiviral",
@@ -651,7 +724,7 @@
           },
           {
             "label": "Formula",
-            "value": "Idoxuridine 120 mg - Excipients q.s. 100 ml."
+            "value": "Idoxuridine 120 mg - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -661,7 +734,10 @@
             "label": "Dosage",
             "value": "Instill 1-2 drops every 2-3 hours."
           }
-        ]
+        ],
+        "focus": "Ocular antiviral",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "10 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "prednisolona",
@@ -683,7 +759,7 @@
           },
           {
             "label": "Formula",
-            "value": "Prednisolone acetate 1000 mg - Phenylephrine hydrochloride 120 mg - Excipients q.s. 100 ml."
+            "value": "Prednisolone acetate 1000 mg - Phenylephrine hydrochloride 120 mg - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -691,9 +767,12 @@
           },
           {
             "label": "Dosage",
-            "value": "Apply 1-2 drops 2-4 times daily in the conjunctival sac; first 24 h may be increased under professional criteria."
+            "value": "Apply 1-2 drops 2-4 times daily in the conjunctival sac; first 24 hours may be increased under professional criteria."
           }
-        ]
+        ],
+        "focus": "Corticosteroid anti-inflammatory",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "5 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "atropina",
@@ -715,7 +794,7 @@
           },
           {
             "label": "Formula",
-            "value": "Atropine sulfate 1.00 g - Excipients q.s. 100 ml."
+            "value": "Atropine sulfate 1.00 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -723,9 +802,12 @@
           },
           {
             "label": "Dosage",
-            "value": "Mydriasis: 1 drop. Moderate uveitis: 1-2 drops every 24 h. Severe uveitis: 1 drop up to 4 times daily."
+            "value": "Mydriasis: 1 drop. Moderate uveitis: 1-2 drops every 24 hours. Severe uveitis: 1 drop up to 4 times daily."
           }
-        ]
+        ],
+        "focus": "Mydriatic / cycloplegic",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "5 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "glaucovet",
@@ -747,7 +829,7 @@
           },
           {
             "label": "Formula",
-            "value": "Pilocarpine hydrochloride 1 g - Excipients q.s. 100 ml."
+            "value": "Pilocarpine hydrochloride 1 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -755,9 +837,12 @@
           },
           {
             "label": "Dosage",
-            "value": "Open-angle glaucoma: 1 drop every 6 h lifelong. Closed-angle glaucoma: intensive initial schedule according to veterinary criteria."
+            "value": "Open-angle glaucoma: 1 drop every 6 hours lifelong. Closed-angle glaucoma: intensive initial schedule according to veterinary criteria."
           }
-        ]
+        ],
+        "focus": "Anti-glaucoma",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "10 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "paracataratas",
@@ -779,7 +864,7 @@
           },
           {
             "label": "Formula",
-            "value": "Potassium iodide 0.150 g - Sodium iodide 0.150 g - Excipients q.s. 100 ml."
+            "value": "Potassium iodide 0.150 g - Sodium iodide 0.150 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -787,9 +872,12 @@
           },
           {
             "label": "Dosage",
-            "value": "After attack dose under veterinary advice, 1 drop every 8 h in both eyes; lifelong treatment."
+            "value": "After attack dose under veterinary advice, 1 drop every 8 hours in both eyes; lifelong treatment."
           }
-        ]
+        ],
+        "focus": "Lens support",
+        "format": "Sterile ophthalmic solution",
+        "presentation": "10 ml dropper bottle - Pack of 24 units."
       },
       {
         "slug": "vistasedan",
@@ -811,7 +899,7 @@
           },
           {
             "label": "Formula",
-            "value": "Naphazoline hydrochloride 0.050 g - Boric acid 0.050 g - Sodium borate 0.050 g - Excipients q.s. 100 ml."
+            "value": "Naphazoline hydrochloride 0.050 g - Boric acid 0.050 g - Sodium borate 0.050 g - Excipients q.s. 100 ml"
           },
           {
             "label": "Indications",
@@ -821,7 +909,10 @@
             "label": "Dosage",
             "value": "Instill continuously on the eye from the nasal angle to the auricular angle."
           }
-        ]
+        ],
+        "focus": "Eye wash",
+        "format": "Ocular wash solution",
+        "presentation": "100 ml drain bottle - Pack of 6 units."
       },
       {
         "slug": "test-schirmer",
@@ -843,7 +934,7 @@
           },
           {
             "label": "Formula",
-            "value": "Sterile diagnostic strips."
+            "value": "Sterile diagnostic strips for evaluation of tear production."
           },
           {
             "label": "Indications",
@@ -853,7 +944,10 @@
             "label": "Dosage",
             "value": "Diagnostic use according to professional Schirmer Test technique."
           }
-        ]
+        ],
+        "focus": "Dry eye diagnosis",
+        "format": "Diagnostic strips",
+        "presentation": "1 envelope measured by 20 sterile units. Pack of 6 envelopes."
       }
     ],
     "detailPage": {
@@ -864,35 +958,124 @@
       "component": "Component",
       "detail": "Detail",
       "notFoundTitle": "Product not found",
-      "notFoundDescription": "The requested sheet is not available in the catalog."
+      "notFoundDescription": "The requested sheet is not available in the catalog.",
+      "summaryTitle": "Technical summary",
+      "technicalSheet": "Technical sheet",
+      "presentation": "Presentation",
+      "noFormula": "Refer to the current technical sheet for composition.",
+      "variantConcentration": "Concentration",
+      "variantBottle1": "Bottle 1",
+      "variantBottle2": "Bottle 2",
+      "variantPack": "Pack",
+      "variantPackValue": "12 units",
+      "ciclocellVariantsTitle": "Concentrations and presentation"
+    },
+    "metaLabels": {
+      "focus": "Primary use",
+      "format": "Form",
+      "presentation": "Presentation"
     }
   },
   "professionalArea": {
     "eyebrow": "Professional area",
-    "title": "Technical information for professional practice",
-    "description": "Access documentation, therapeutic support, and consultation material to integrate our solutions with professional judgment in small and large animals.",
-    "cta": "Request access",
+    "title": "Technical information and professional inquiries",
+    "description": "Technical sheets, presentations, and commercial guidance for veterinarians, clinics, distributors, and institutions.",
+    "cta": "Send inquiry",
     "resources": [
-      "Technical sheets and supporting bibliography",
-      "Training for veterinary teams",
-      "Guidance on therapeutic protocols",
-      "Direct channel for professional and institutional inquiries"
+      "Technical information about products and presentations",
+      "Availability inquiries by country or area",
+      "Guidance for clinics, veterinary practices, and institutions",
+      "Commercial routing for distributors and foreign trade"
     ]
+  },
+  "distributors": {
+    "eyebrow": "Commercial network",
+    "title": "Distributors by country and zone",
+    "description": "Find the right contact to ask about availability, presentations, and access to LOVE products in your region.",
+    "zoneCount": "{{count}} zones",
+    "labels": {
+      "country": "Country",
+      "available": "Distributor listed",
+      "askAvailability": "Ask us",
+      "emptyZone": "We are updating the information for this zone. Contact us and we will indicate the corresponding distributor.",
+      "contactCta": "Ask for distributor",
+      "website": "Website"
+    },
+    "export": {
+      "eyebrow": "Foreign trade",
+      "title": "Distribution and commercial representation",
+      "description": "For inquiries about adding LOVE products, international availability, or coverage in new territories, our foreign trade team can guide the corresponding contact.",
+      "cta": "Ask about distribution"
+    }
+  },
+  "export": {
+    "eyebrow": "Foreign trade",
+    "title": "Add veterinary ophthalmology to your market",
+    "description": "LOVE Sudamericana develops a specialized line for distributors, importers, and veterinary companies looking to add ophthalmic products with a professional focus.",
+    "primaryCta": "Distribute LOVE",
+    "secondaryCta": "View distributors",
+    "contactBox": {
+      "eyebrow": "Commercial inquiry",
+      "title": "Start the conversation",
+      "description": "Tell us where you operate and what type of channel you have. With that, we can guide the first exchange.",
+      "items": [
+        "Country or area of interest",
+        "Company and channel type",
+        "Products or lines of interest"
+      ],
+      "cta": "Start contact"
+    },
+    "highlights": {
+      "items": [
+        {
+          "title": "Specialized portfolio",
+          "description": "Medicines, materials, and ophthalmic products organized by indication."
+        },
+        {
+          "title": "Small and large animals",
+          "description": "Lines for veterinary clinics, field distributors, and production channels."
+        },
+        {
+          "title": "Commercial support",
+          "description": "Product information, presentations, and availability to organize incorporation."
+        },
+        {
+          "title": "Territory-based conversation",
+          "description": "Each inquiry is handled according to country, coverage area, and channel type."
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "Representation",
+      "title": "Designed for distributors, importers, and veterinary companies",
+      "description": "If your company already works with the veterinary channel and wants to ask about distribution, representation, or adding LOVE products, you can email us directly.",
+      "quote": "The initial conversation helps identify real opportunities: market, coverage, channel, and products with the best fit.",
+      "cta": "Talk to foreign trade"
+    }
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Let's talk about your professional practice",
-    "description": "Complete the form and our team will contact you with guidance on veterinary ophthalmic products, technical documentation, availability, and professional access.",
+    "title": "Inquiries and availability",
+    "description": "Complete the form and our team will contact you about technical information, stock, distribution, or access to materials.",
     "email": "contacto@lovesudamericana.com",
     "region": "Regional support for South America",
     "fields": {
       "firstName": "First name",
       "lastName": "Last name",
       "email": "Professional email",
-      "clinic": "Institution or facility",
-      "message": "Message"
+      "clinic": "Institution or practice",
+      "message": "Message",
+      "website": "Website"
     },
-    "submit": "Send inquiry"
+    "submit": "Send inquiry",
+    "subject": "Inquiry from the LOVE website",
+    "subjectFallback": "Inquiry",
+    "mailLabels": {
+      "name": "Name",
+      "email": "Email",
+      "organization": "Institution or practice",
+      "message": "Message"
+    }
   },
   "footer": {
     "description": "Veterinary pharmaceutical laboratory with an exclusive plant for animal ophthalmology.",

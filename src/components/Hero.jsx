@@ -67,13 +67,13 @@ function Hero() {
               />
             ))}
             <div className="absolute inset-0 bg-gradient-to-t from-[#002F63]/30 via-transparent to-transparent" />
-            <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-5">
-              <div className="grid max-w-[22rem] gap-3 rounded-2xl border border-[#FFFFFF]/60 bg-[#FFFFFF]/92 p-5 shadow-[0_22px_60px_#002F6320] backdrop-blur">
-                <p className="text-sm font-bold text-[#002F63]">{t('hero.cardTitle')}</p>
-                <p className="text-sm leading-6 text-[#5C6F9E]">
-                  {t('hero.cardDescription')}
-                </p>
-              </div>
+            <div className="absolute bottom-5 left-5 hidden max-w-[20rem] gap-2 rounded-2xl border border-[#FFFFFF]/30 bg-[#002F63]/92 p-5 text-[#FFFFFF] shadow-[0_18px_50px_#002F6340] backdrop-blur md:grid">
+              <p className="text-lg font-bold leading-6">{t('hero.cardTitle')}</p>
+              <p className="text-sm leading-6 text-[#E7EEF8]">
+                {t('hero.cardDescription')}
+              </p>
+            </div>
+            <div className="absolute bottom-5 right-5 flex items-end justify-end">
               <div className="flex rounded-full border border-[#FFFFFF]/60 bg-[#FFFFFF]/85 p-1.5 shadow-sm backdrop-blur">
                 {heroSlides.map((slide, index) => (
                   <button
@@ -88,6 +88,12 @@ function Hero() {
                 ))}
               </div>
             </div>
+          </div>
+          <div className="mt-4 rounded-2xl border border-[#5C6F9E]/20 bg-[#002F63] p-5 text-[#FFFFFF] shadow-[0_18px_50px_#002F6320] md:hidden">
+            <p className="text-lg font-bold leading-6">{t('hero.cardTitle')}</p>
+            <p className="mt-2 text-sm leading-6 text-[#E7EEF8]">
+              {t('hero.cardDescription')}
+            </p>
           </div>
         </div>
       </div>
