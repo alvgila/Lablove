@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 
 function Contact() {
   const { t } = useTranslation()
+  const roles = t('contact.roles', { returnObjects: true })
 
   const handleSubmit = (event) => {
     event.preventDefault()
@@ -14,9 +15,11 @@ function Contact() {
     }
 
     const name = `${data.nombre || ''} ${data.apellido || ''}`.trim()
+    const selectedRole = roles.find((role) => role.value === data.rol)?.label || data.rol || ''
     const subject = `${t('contact.subject')} - ${name || t('contact.subjectFallback')}`
     const body = [
       `${t('contact.mailLabels.name')}: ${name}`,
+      `${t('contact.mailLabels.role')}: ${selectedRole}`,
       `${t('contact.mailLabels.email')}: ${data.email || ''}`,
       `${t('contact.mailLabels.organization')}: ${data.clinica || ''}`,
       '',
@@ -46,6 +49,20 @@ function Contact() {
             {t('contact.fields.website')}
             <input type="text" name="website" tabIndex="-1" autoComplete="off" />
           </label>
+          <label className="grid gap-2 text-sm font-semibold">
+            {t('contact.fields.role')}
+            <select
+              className="rounded-xl border border-[#5C6F9E]/25 bg-[#F4F7FB] px-4 py-3 font-normal outline-none transition duration-300 focus:border-[#003F7D] focus:bg-[#FFFFFF] focus:ring-4 focus:ring-[#5C6F9E]/20"
+              name="rol"
+              defaultValue=""
+              required
+            >
+              <option value="" disabled>{t('contact.fields.rolePlaceholder')}</option>
+              {roles.map((role) => (
+                <option key={role.value} value={role.value}>{role.label}</option>
+              ))}
+            </select>
+          </label>
           <div className="grid gap-5 md:grid-cols-2">
             <label className="grid gap-2 text-sm font-semibold">
               {t('contact.fields.firstName')}
@@ -67,6 +84,15 @@ function Contact() {
           <label className="grid gap-2 text-sm font-semibold">
             {t('contact.fields.message')}
             <textarea className="min-h-32 rounded-xl border border-[#5C6F9E]/25 bg-[#F4F7FB] px-4 py-3 font-normal outline-none transition duration-300 focus:border-[#003F7D] focus:bg-[#FFFFFF] focus:ring-4 focus:ring-[#5C6F9E]/20" name="mensaje" required />
+          </label>
+          <label className="flex items-start gap-3 text-sm font-semibold leading-6 text-[#5C6F9E]">
+            <input
+              type="checkbox"
+              name="privacidad"
+              required
+              className="mt-1 h-4 w-4 rounded border-[#5C6F9E]/30 text-[#003F7D] accent-[#003F7D]"
+            />
+            <span>{t('contact.privacy')}</span>
           </label>
           <button
             type="submit"

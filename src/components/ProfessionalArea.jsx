@@ -19,12 +19,12 @@ function ProfessionalArea() {
         <div className="rounded-2xl border border-[#5C6F9E]/20 bg-[#F4F7FB] p-8 shadow-[0_18px_50px_#002F6314] md:p-10">
           <div className="grid gap-4">
             {resources.map((resource) => (
-              <div key={resource} className="flex gap-4 rounded-xl border border-[#5C6F9E]/20 bg-[#FFFFFF] p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_14px_36px_#002F6314]">
-                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-lg border border-[#5C6F9E]/25 bg-[#F4F7FB]">
-                  <span className="h-3 w-3 rounded-full bg-[#003F7D]" />
-                </span>
+              <a key={resource} href="#contacto" className="group flex items-center justify-between gap-5 rounded-xl border border-[#5C6F9E]/20 bg-[#FFFFFF] p-5 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-[#003F7D]/35 hover:shadow-[0_14px_36px_#002F6314]">
                 <p className="font-semibold leading-7 text-[#002F63]">{resource}</p>
-              </div>
+                <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#F4F7FB] text-sm font-bold text-[#003F7D] transition duration-300 group-hover:bg-[#003F7D] group-hover:text-[#FFFFFF] group-hover:translate-x-1" aria-hidden="true">
+                  →
+                </span>
+              </a>
             ))}
           </div>
           <a

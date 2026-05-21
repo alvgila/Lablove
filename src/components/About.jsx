@@ -3,7 +3,6 @@ import { useTranslation } from 'react-i18next'
 function About() {
   const { t } = useTranslation()
   const paragraphs = t('about.paragraphs', { returnObjects: true })
-  const stats = t('about.stats', { returnObjects: true })
 
   return (
     <section id="nosotros" className="border-t border-[#5C6F9E]/20 bg-[#FFFFFF] py-28 md:py-32">
@@ -20,14 +19,6 @@ function About() {
               {paragraph}
             </p>
           ))}
-          <div className="grid gap-5 pt-4 sm:grid-cols-3">
-            {stats.map((stat) => (
-              <div key={stat.label} className="rounded-xl border border-[#5C6F9E]/20 bg-[#F4F7FB] p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_#002F6314]">
-                <p className="text-4xl font-bold text-[#003F7D]">{stat.value}</p>
-                <p className="mt-3 text-sm font-medium leading-6 text-[#5C6F9E]">{stat.label}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>

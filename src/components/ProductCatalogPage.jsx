@@ -61,9 +61,10 @@ function ProductCatalogPage() {
               <a
                 key={category.id}
                 href={`#${category.id}`}
-                className="rounded-full border border-[#5C6F9E]/30 bg-[#FFFFFF] px-4 py-2 text-sm font-bold text-[#003F7D] transition duration-300 hover:-translate-y-0.5 hover:border-[#003F7D]"
+                className="inline-flex items-center gap-2 rounded-full border border-[#5C6F9E]/25 bg-[#FFFFFF] px-3 py-2 text-sm font-bold text-[#003F7D] shadow-sm shadow-[#002F63]/5 transition duration-300 hover:-translate-y-0.5 hover:border-[#003F7D] hover:shadow-md"
               >
-                {category.title}
+                <CategoryIcon type={category.icon} size="2xs" />
+                <span>{category.navLabel || category.title}</span>
               </a>
             ))}
           </div>

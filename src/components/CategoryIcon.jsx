@@ -71,7 +71,7 @@ function IconShape({ type }) {
 
 function CategoryIcon({ type, size = 'md' }) {
   const icon = iconStyles[type] ?? iconStyles.lubricants
-  const sizeClass = size === 'xs' ? 'h-12 w-12' : size === 'sm' ? 'h-14 w-14' : 'h-16 w-16'
+  const sizeClass = size === '2xs' ? 'h-8 w-8' : size === 'xs' ? 'h-12 w-12' : size === 'sm' ? 'h-14 w-14' : 'h-16 w-16'
 
   return (
     <svg className={sizeClass} viewBox="0 0 64 64" fill="none" aria-hidden="true">

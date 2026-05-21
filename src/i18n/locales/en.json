@@ -34,24 +34,24 @@
   },
   "about": {
     "eyebrow": "About",
-    "title": "Ophthalmic specialization with regional reach",
+    "title": "Ophthalmic specialization with international projection",
     "paragraphs": [
-      "We develop and manufacture veterinary ophthalmic medicines with a line designed for small animals, large animals, and production settings.",
-      "We work with a model plant dedicated exclusively to animal ophthalmology and processes aligned with international standards.",
-      "Our regional presence allows us to respond to different clinical, sanitary, and commercial realities across South America."
+      "LOVE Sudamericana develops and manufactures veterinary ophthalmic products with a technical, specific approach focused on real clinical and production needs.",
+      "Our processes are supported by GMP and ISO standards, integrating quality, documentation, and traceability from development to commercial availability.",
+      "With presence in Latin America and Asia, we support veterinarians, distributors, and institutions seeking reliable ophthalmic solutions for small and large animals."
     ],
     "stats": [
       {
-        "value": "+12",
-        "label": "countries with commercial and technical presence"
+        "value": "GMP",
+        "label": "good manufacturing practices"
       },
       {
-        "value": "100%",
-        "label": "plant dedicated to animal ophthalmology"
+        "value": "ISO",
+        "label": "quality management"
       },
       {
-        "value": "INT",
-        "label": "processes aligned with international standards"
+        "value": "LATAM + Asia",
+        "label": "international presence"
       }
     ]
   },
@@ -77,6 +77,7 @@
         "id": "lubricantes-oculares",
         "href": "/productos#lubricantes-oculares",
         "icon": "lubricants",
+        "navLabel": "Lubricants",
         "title": "Ocular lubricants",
         "catalogTitle": "Ocular lubricants",
         "description": "Hydration, comfort, and tear film support for daily ocular care.",
@@ -89,6 +90,7 @@
         "id": "antibioticos-oftalmicos",
         "href": "/productos#antibioticos-oftalmicos",
         "icon": "antibiotics",
+        "navLabel": "Antibiotics",
         "title": "Ophthalmic antibiotics",
         "catalogTitle": "Ophthalmic antibiotics",
         "description": "Solutions and ointments to support the management of ocular infections.",
@@ -106,6 +108,7 @@
         "id": "antiinflamatorios-oftalmicos",
         "href": "/productos#antiinflamatorios-oftalmicos",
         "icon": "antiInflammatory",
+        "navLabel": "Anti-inflammatory",
         "title": "Ophthalmic anti-inflammatories",
         "catalogTitle": "Ophthalmic anti-inflammatories",
         "description": "Options for managing inflammation, congestion, and combined conditions.",
@@ -121,6 +124,7 @@
         "id": "higiene-ocular",
         "href": "/productos#higiene-ocular",
         "icon": "hygiene",
+        "navLabel": "Hygiene",
         "title": "Ocular hygiene",
         "catalogTitle": "Ocular hygiene",
         "description": "Preparation, washing, and care of the ocular surface before or during attention.",
@@ -132,6 +136,7 @@
         "id": "diagnostico-oftalmico",
         "href": "/productos#diagnostico-oftalmico",
         "icon": "diagnostics",
+        "navLabel": "Diagnostics",
         "title": "Ophthalmic diagnostics",
         "catalogTitle": "Ophthalmic diagnostics",
         "description": "Practical tools to evaluate ocular parameters and guide clinical decisions.",
@@ -143,6 +148,7 @@
         "id": "tratamientos-complementarios",
         "href": "/productos#tratamientos-complementarios",
         "icon": "complementary",
+        "navLabel": "Complementary",
         "title": "Complementary treatments",
         "catalogTitle": "Complementary treatments",
         "description": "Specific therapies to reinforce veterinary ophthalmic protocols.",
@@ -995,11 +1001,7 @@
     "zoneCount": "{{count}} zones",
     "labels": {
       "country": "Country",
-      "available": "Distributor listed",
-      "askAvailability": "Ask us",
-      "emptyZone": "We are updating the information for this zone. Contact us and we will indicate the corresponding distributor.",
-      "contactCta": "Ask for distributor",
-      "website": "Website"
+      "zone": "Zone"
     },
     "export": {
       "eyebrow": "Foreign trade",
@@ -1010,20 +1012,20 @@
   },
   "export": {
     "eyebrow": "Foreign trade",
-    "title": "Add veterinary ophthalmology to your market",
-    "description": "LOVE Sudamericana develops a specialized line for distributors, importers, and veterinary companies looking to add ophthalmic products with a professional focus.",
-    "primaryCta": "Distribute LOVE",
-    "secondaryCta": "View distributors",
+    "title": "Do you want to represent LOVE in your country?",
+    "description": "We are looking for distributors and importers connected to the veterinary channel to develop our ophthalmic line in new markets.",
+    "primaryCta": "I want to represent LOVE",
+    "secondaryCta": "",
     "contactBox": {
-      "eyebrow": "Commercial inquiry",
-      "title": "Start the conversation",
-      "description": "Tell us where you operate and what type of channel you have. With that, we can guide the first exchange.",
+      "eyebrow": "LOVE representation",
+      "title": "A specialized line for the veterinary channel",
+      "description": "Veterinary ophthalmic products for clinics, field distributors, and companies with territorial coverage.",
       "items": [
-        "Country or area of interest",
-        "Company and channel type",
-        "Products or lines of interest"
+        "Veterinary distribution",
+        "Import and representation",
+        "Territorial coverage"
       ],
-      "cta": "Start contact"
+      "cta": ""
     },
     "highlights": {
       "items": [
@@ -1037,20 +1039,20 @@
         },
         {
           "title": "Commercial support",
-          "description": "Product information, presentations, and availability to organize incorporation."
+          "description": "Product information, presentations, and availability to add the line."
         },
         {
-          "title": "Territory-based conversation",
-          "description": "Each inquiry is handled according to country, coverage area, and channel type."
+          "title": "Country representation",
+          "description": "Commercial development focused on new markets and coverage areas."
         }
       ]
     },
     "approach": {
-      "eyebrow": "Representation",
-      "title": "Designed for distributors, importers, and veterinary companies",
-      "description": "If your company already works with the veterinary channel and wants to ask about distribution, representation, or adding LOVE products, you can email us directly.",
-      "quote": "The initial conversation helps identify real opportunities: market, coverage, channel, and products with the best fit.",
-      "cta": "Talk to foreign trade"
+      "eyebrow": "Commercial partner",
+      "title": "Veterinary ophthalmic portfolio for new markets",
+      "description": "Designed for companies already operating in the veterinary channel and looking to build a serious representation with a differentiated line of medicines, materials, and ophthalmic products.",
+      "quote": "",
+      "cta": ""
     }
   },
   "contact": {
@@ -1062,10 +1064,12 @@
     "fields": {
       "firstName": "First name",
       "lastName": "Last name",
-      "email": "Professional email",
-      "clinic": "Institution or practice",
+      "email": "Email",
+      "clinic": "Company, institution, or city",
       "message": "Message",
-      "website": "Website"
+      "website": "Website",
+      "role": "Profile",
+      "rolePlaceholder": "Select your profile"
     },
     "submit": "Send inquiry",
     "subject": "Inquiry from the LOVE website",
@@ -1073,9 +1077,33 @@
     "mailLabels": {
       "name": "Name",
       "email": "Email",
-      "organization": "Institution or practice",
-      "message": "Message"
-    }
+      "organization": "Company, institution, or city",
+      "message": "Message",
+      "role": "Profile"
+    },
+    "roles": [
+      {
+        "value": "veterinarian",
+        "label": "Veterinarian"
+      },
+      {
+        "value": "clinic",
+        "label": "Veterinary clinic"
+      },
+      {
+        "value": "distributor",
+        "label": "Distributor"
+      },
+      {
+        "value": "institution",
+        "label": "Institution"
+      },
+      {
+        "value": "individual",
+        "label": "Individual"
+      }
+    ],
+    "privacy": "I accept that my data may be used to respond to this inquiry."
   },
   "footer": {
     "description": "Veterinary pharmaceutical laboratory with an exclusive plant for animal ophthalmology.",

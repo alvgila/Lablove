@@ -13,6 +13,23 @@ function findAnyDetail(product, targets) {
   return targets.map((target) => findDetail(product, target)).find(Boolean)
 }
 
+const smallAnimalSpecies = new Set(['Caninos', 'Felinos', 'Canines', 'Felines'])
+const largeAnimalSpecies = new Set(['Equinos', 'Bovinos', 'Equines', 'Bovines'])
+
+function getAnimalGroups(species, labels) {
+  const groups = []
+
+  if (species.some((item) => smallAnimalSpecies.has(item))) {
+    groups.push(labels.small)
+  }
+
+  if (species.some((item) => largeAnimalSpecies.has(item))) {
+    groups.push(labels.large)
+  }
+
+  return groups
+}
+
 function getFormulaRows(value) {
   if (!value) return []
 
@@ -139,6 +156,7 @@ function ProductSheetPrototype({
   dosage,
   formulaRows,
   remainingDetails,
+  animalGroups,
 }) {
   return (
     <main className="bg-[#F4F7FB]">
@@ -148,7 +166,7 @@ function ProductSheetPrototype({
         </a>
 
         <article className="mt-8 overflow-hidden rounded-2xl border border-[#5C6F9E]/20 bg-[#FFFFFF] shadow-[0_24px_80px_#002F6314]">
-          <header className="grid gap-8 border-b border-[#5C6F9E]/15 p-6 md:p-8 lg:grid-cols-[1fr_220px] lg:items-start">
+          <header className="grid gap-8 border-b border-[#5C6F9E]/15 p-6 md:p-8 lg:grid-cols-[minmax(0,1fr)_300px] lg:items-center">
             <div>
               <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#5C6F9E]">
                 {labels.technicalSheet}
@@ -160,7 +178,7 @@ function ProductSheetPrototype({
                 {product.description}
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
-                <span className="rounded-lg bg-[#003F7D] px-3 py-1.5 text-sm font-bold text-[#FFFFFF]">
+                <span className="rounded-lg border border-[#5C6F9E]/25 bg-[#F4F7FB] px-3 py-1.5 text-sm font-bold text-[#003F7D]">
                   {product.focus}
                 </span>
                 <span className="rounded-lg border border-[#5C6F9E]/25 bg-[#F4F7FB] px-3 py-1.5 text-sm font-bold text-[#003F7D]">
@@ -169,15 +187,15 @@ function ProductSheetPrototype({
               </div>
             </div>
 
-            <div className="rounded-2xl border border-[#5C6F9E]/15 bg-[#F4F7FB] p-4">
+            <div className="flex justify-center lg:justify-end">
               {productImages[product.slug] ? (
                 <img
                   src={productImages[product.slug]}
                   alt={product.imageAlt}
-                  className="mx-auto h-40 w-full object-contain"
+                  className="max-h-72 w-full max-w-[300px] object-contain"
                 />
               ) : (
-                <div className="grid h-40 place-items-center rounded-xl bg-[#FFFFFF]">
+                <div className="grid h-56 w-full max-w-[280px] place-items-center rounded-xl bg-[#F4F7FB]">
                   <p className="text-4xl font-bold text-[#003F7D]">{product.shortName}</p>
                 </div>
               )}
@@ -195,12 +213,12 @@ function ProductSheetPrototype({
                 <SheetField label={metaLabels.presentation}>{product.presentation}</SheetField>
                 <SheetField label={labels.species}>
                   <div className="flex flex-wrap gap-2">
-                    {product.species.map((species) => (
+                    {animalGroups.map((group) => (
                       <span
-                        key={species}
+                        key={group}
                         className="rounded-full border border-[#5C6F9E]/25 bg-[#FFFFFF] px-3 py-1 text-xs font-bold text-[#003F7D]"
                       >
-                        {species}
+                        {group}
                       </span>
                     ))}
                   </div>
@@ -229,6 +247,7 @@ function ProductDetailPage({ slug }) {
   const product = products.find((item) => item.slug === slug)
   const labels = t('products.detailPage', { returnObjects: true })
   const metaLabels = t('products.metaLabels', { returnObjects: true })
+  const animalGroupLabels = t('products.animalGroups', { returnObjects: true })
 
   if (!product) {
     return (
@@ -248,6 +267,7 @@ function ProductDetailPage({ slug }) {
   const indications = findAnyDetail(product, ['indicaciones', 'indications'])
   const dosage = findAnyDetail(product, ['posología', 'dosage'])
   const formulaRows = getFormulaRows(formula?.value)
+  const animalGroups = getAnimalGroups(product.species, animalGroupLabels)
   const remainingDetails =
     product.details?.filter((detail) => {
       const label = normalizeText(detail.label)
@@ -270,6 +290,7 @@ function ProductDetailPage({ slug }) {
       dosage={dosage}
       formulaRows={formulaRows}
       remainingDetails={remainingDetails}
+      animalGroups={animalGroups}
     />
   )
 }
