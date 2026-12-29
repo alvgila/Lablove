@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { contactEmail, exportEmail } from '../data/site'
+import { address, contactEmail, exportEmail, phone } from '../data/site'
 
 const inputClass = 'h-12 w-full rounded-xl border border-[#5C6F9E]/50 bg-white px-4 text-lg font-normal'
 
@@ -81,6 +81,16 @@ function Contact({ isExport = false }) {
           <a href={`mailto:${email}`} className="mt-1 inline-block text-lg font-bold break-all underline-offset-4 hover:underline">
             {email}
           </a>
+          {!isExport && (
+            <>
+              <p className="mt-5 text-[#4A5C8A]">{t('contact.phoneTitle')}</p>
+              <a href={phone.href} className="mt-1 inline-block text-lg font-bold underline-offset-4 hover:underline">
+                {phone.label}
+              </a>
+              <p className="mt-5 text-[#4A5C8A]">{t('contact.addressTitle')}</p>
+              <p className="mt-1 text-lg font-bold">{address}</p>
+            </>
+          )}
         </div>
 
         <form onSubmit={handleSubmit} className="grid gap-5 rounded-3xl bg-white p-6 md:p-9">

@@ -53,11 +53,10 @@
     "eyeAlt": "Cuidado ocular veterinario en un caballo, un perro, una vaca y un gato"
   },
   "about": {
-    "title": "Especialización oftálmica con proyección internacional",
-    "paragraphs": [
-      "LOVE Sudamericana desarrolla y fabrica productos oftálmicos veterinarios con una mirada técnica, específica y orientada a las necesidades reales de la práctica clínica y productiva.",
-      "Integramos calidad, documentación y trazabilidad desde el desarrollo hasta la disponibilidad comercial, para que veterinarios, distribuidores e instituciones cuenten con soluciones oftálmicas confiables para pequeños y grandes animales."
-    ]
+    "title": "Una vida entera cuidando la mirada de los animales",
+    "description": "Investigamos, desarrollamos y fabricamos con un solo propósito: cuidar la salud ocular de pequeños y grandes animales.",
+    "story": "El laboratorio sigue <strong>en manos del grupo que lo fundó</strong>, y universidades y asociaciones veterinarias <strong>recurren a nuestra experiencia</strong> clínica y terapéutica.",
+    "quality": "Trabajamos con procesos apoyados en <strong>normas GMP e ISO</strong> y trazabilidad desde el desarrollo hasta la disponibilidad comercial. Así acompañamos a veterinarios, distribuidores e instituciones de <strong>Latinoamérica y Asia</strong>, en la clínica y en el campo."
   },
   "products": {
     "title": "Portfolio oftálmico veterinario",
@@ -1043,7 +1042,7 @@
           "description": "Una misma línea para pequeños y grandes animales, que llega a clínicas, veterinarias y productores."
         },
         {
-          "title": "Especialistas, no generalistas",
+          "title": "Dedicación total a los ojos",
           "description": "Formulamos y fabricamos en una planta dedicada exclusivamente a oftalmología animal."
         },
         {
@@ -1080,8 +1079,6 @@
   "contact": {
     "title": "Consultas y disponibilidad",
     "description": "Completá el formulario y nuestro equipo se pondrá en contacto por información técnica, stock, distribución o acceso a materiales.",
-    "email": "contacto@lovesudamericana.com",
-    "region": "Atención regional para Sudamérica",
     "fields": {
       "firstName": "Nombre",
       "lastName": "Apellido",
@@ -1131,7 +1128,9 @@
     "copy": "Copiar mensaje",
     "copied": "Mensaje copiado",
     "copyError": "No se pudo copiar. Seleccioná el texto y copialo.",
-    "productMessage": "Quisiera recibir información sobre {{product}}."
+    "productMessage": "Quisiera recibir información sobre {{product}}.",
+    "phoneTitle": "Teléfono",
+    "addressTitle": "Dirección"
   },
   "footer": {
     "description": "Laboratorio farmacéutico veterinario con planta exclusiva para oftalmología animal.",

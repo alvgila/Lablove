@@ -26,7 +26,7 @@ function getOffset(index, position, total) {
 function getItemStyle(offset) {
   const angle = Math.max(-maxAngle, Math.min(maxAngle, offset * stepAngle)) * (Math.PI / 180)
   const depth = Math.cos(angle)
-  const opacity = Math.max(0, Math.min(1, 1 - (Math.abs(offset) - 2) * 0.55))
+  const opacity = Math.max(0, Math.min(1, 1 - (Math.abs(offset) - 2)))
 
   return {
     transform: `translate3d(calc(-50% + var(--arc-radius) * ${Math.sin(angle).toFixed(4)}), calc(var(--arc-rise) * ${(depth - 1).toFixed(4)}), 0) scale(${(0.35 + 0.65 * depth).toFixed(4)})`,
@@ -160,7 +160,7 @@ function ProductArc() {
         })}
       </div>
 
-      <div className="relative mx-auto mt-4 flex max-w-lg items-center justify-between gap-3 px-6">
+      <div className="relative mx-auto mt-6 flex lg:mt-10 max-w-lg items-center justify-between gap-3 px-6">
         <ArrowButton direction="left" label={t('hero.shelfPrevious')} onClick={() => setPosition((value) => value - 1)} />
         <div aria-live="polite" className="grid min-h-[5.5rem] place-content-center text-center">
           <a href={`/productos/${current.slug}`} className="text-balance text-xl font-bold leading-tight hover:underline sm:text-2xl">
