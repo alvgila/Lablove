@@ -9,7 +9,7 @@ function LanguageSwitcher() {
   const { i18n, t } = useTranslation()
 
   return (
-    <div className="flex items-center rounded-full border border-[#5C6F9E]/20 bg-[#F4F7FB] p-1 shadow-sm" aria-label={t('language.label')}>
+    <div className="flex items-center rounded-full border border-[#5C6F9E]/20 bg-[#F4F7FB] p-1" role="group" aria-label={t('language.label')}>
       {languages.map((language) => {
         const isActive = i18n.resolvedLanguage === language.code
 
@@ -19,7 +19,7 @@ function LanguageSwitcher() {
             type="button"
             onClick={() => i18n.changeLanguage(language.code)}
             className={`rounded-full px-3 py-2 text-xs font-semibold transition duration-300 ${
-              isActive ? 'bg-[#003F7D] text-[#FFFFFF] shadow-sm' : 'text-[#5C6F9E] hover:text-[#003F7D]'
+              isActive ? 'bg-[#003F7D] text-[#FFFFFF]' : 'text-[#5C6F9E] hover:text-[#003F7D]'
             }`}
             aria-pressed={isActive}
           >

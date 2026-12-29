@@ -1,49 +1,30 @@
 import { productImages } from '../data/productImages'
 
-function ProductCard({ product, labels }) {
+function ProductCard({ product, headingLevel: Heading = 'h3' }) {
   return (
-    <article className="group overflow-hidden rounded-2xl border border-[#5C6F9E]/20 bg-[#FFFFFF] shadow-[0_18px_50px_#002F6314] transition duration-300 hover:-translate-y-1.5 hover:border-[#003F7D]/35 hover:shadow-[0_24px_70px_#002F6324]">
-      <a href={`/productos/${product.slug}`} className="grid aspect-[4/3] place-items-center border-b border-[#5C6F9E]/20 bg-[#F4F7FB] p-6">
-        {productImages[product.slug] ? (
-          <img
-            src={productImages[product.slug]}
-            alt={product.imageAlt}
-            loading="lazy"
-            decoding="async"
-            className="h-full w-full object-contain transition duration-300 group-hover:scale-[1.03]"
-          />
-        ) : (
-          <div className="grid h-full w-full place-items-center rounded-xl border border-dashed border-[#5C6F9E]/35 bg-[#FFFFFF]/70">
-            <div className="text-center">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#5C6F9E]">
-                {labels.imagePlaceholder}
-              </p>
-              <p className="mt-2 text-3xl font-bold text-[#003F7D]">{product.shortName}</p>
-            </div>
-          </div>
-        )}
-      </a>
-
-      <div className="p-7">
-        <div className="mb-5 flex flex-wrap gap-2">
-          <span className="rounded-lg border border-[#5C6F9E]/25 bg-[#F4F7FB] px-3 py-1.5 text-xs font-bold leading-5 text-[#003F7D]">
-            {product.focus}
-          </span>
-        </div>
-        <h3 className="text-2xl font-bold text-[#002F63]">
-          <a href={`/productos/${product.slug}`} className="transition duration-300 hover:text-[#003F7D]">
-            {product.name}
-          </a>
-        </h3>
-        <p className="mt-2 text-sm font-bold text-[#5C6F9E]">{product.format}</p>
-        <p className="mt-4 leading-7 text-[#5C6F9E]">{product.description}</p>
-
-        <a href={`/productos/${product.slug}`} className="mt-8 inline-flex w-full items-center justify-center rounded-full border border-[#003F7D]/25 bg-[#F4F7FB] px-5 py-3 text-sm font-bold text-[#003F7D] transition duration-300 group-hover:border-[#003F7D] group-hover:bg-[#003F7D] group-hover:text-[#FFFFFF]">
-          {labels.cta}
-          <span className="ml-2 transition duration-300 group-hover:translate-x-1" aria-hidden="true">→</span>
-        </a>
+    <a
+      href={`/productos/${product.slug}`}
+      className="group grid h-full grid-cols-[7rem_1fr] items-center overflow-hidden rounded-2xl border border-[#5C6F9E]/20 bg-white transition-colors hover:border-[#003F7D] sm:grid-cols-1 sm:grid-rows-[auto_1fr] sm:items-stretch"
+    >
+      <div className="grid h-full place-items-center overflow-hidden bg-[#EAEFF8] sm:aspect-[4/3] sm:h-auto">
+        <img
+          src={productImages[product.slug]}
+          alt=""
+          width="800"
+          height="600"
+          loading="lazy"
+          decoding="async"
+          className="h-28 w-full scale-105 object-cover transition-transform duration-300 group-hover:scale-110 sm:h-full sm:scale-110 sm:object-contain sm:group-hover:scale-[1.16]"
+        />
       </div>
-    </article>
+      <div className="px-4 py-3 sm:p-5">
+        <Heading className="text-lg font-bold leading-snug text-[#002F63] group-hover:underline sm:text-xl">
+          {product.name}
+        </Heading>
+        <p className="mt-1 leading-snug text-[#002F63]">{product.focus}</p>
+        <p className="mt-1.5 text-sm text-[#5C6F9E]">{product.format}</p>
+      </div>
+    </a>
   )
 }
 

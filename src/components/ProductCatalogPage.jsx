@@ -1,33 +1,67 @@
+import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import CategoryIcon from './CategoryIcon'
+import { getProductForm, productForms } from '../data/productForms'
+import { normalizeText } from '../utils'
+import PageHeader from './PageHeader'
 import ProductCard from './ProductCard'
 
-function getProductsBySlug(products, slugs) {
-  return slugs.map((slug) => products.find((product) => product.slug === slug)).filter(Boolean)
+const paramNames = { query: 'q', form: 'forma' }
+
+// Filters live in the address, so they survive opening a product and going back.
+function readFilters(categories) {
+  const params = new URLSearchParams(window.location.search)
+  const hash = window.location.hash.slice(1)
+  const line = categories.some((category) => category.id === hash) ? hash : ''
+  const form = params.get(paramNames.form)
+
+  return {
+    query: params.get(paramNames.query) ?? '',
+    // The form filter only applies when looking at all lines.
+    form: !line && productForms.includes(form) ? form : '',
+    line,
+  }
 }
 
-function ProductCategorySection({ category, products, labels }) {
-  return (
-    <section id={category.id} className="scroll-mt-32 border-t border-[#5C6F9E]/20 py-20 first:border-t-0 first:pt-0 md:py-24">
-      <div className="flex max-w-4xl gap-5">
-        <div className="shrink-0">
-          <CategoryIcon type={category.icon} size="sm" />
-        </div>
-        <div>
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#5C6F9E]">{category.title}</p>
-          <h2 className="mt-3 text-4xl font-bold tracking-tight text-[#002F63] md:text-5xl">
-            {category.catalogTitle}
-          </h2>
-          <p className="mt-5 text-lg leading-8 text-[#5C6F9E]">{category.description}</p>
-        </div>
-      </div>
+function writeFilters({ query, form, line }) {
+  const params = new URLSearchParams(window.location.search)
 
-      <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {products.map((product) => (
-          <ProductCard key={`${category.id}-${product.slug}`} product={product} labels={labels} />
-        ))}
-      </div>
-    </section>
+  for (const [name, value] of [[paramNames.query, query.trim()], [paramNames.form, form]]) {
+    if (value) params.set(name, value)
+    else params.delete(name)
+  }
+
+  const search = params.toString()
+  window.history.replaceState(null, '', `${window.location.pathname}${search ? `?${search}` : ''}${line ? `#${line}` : ''}`)
+}
+
+function toWords(value) {
+  return normalizeText(value).split(/[^\p{L}\p{N}]+/u).filter(Boolean)
+}
+
+function getSearchWords(product, category) {
+  const details = product.details
+    .filter((detail) => !/^(posologia|dosage)/.test(normalizeText(detail.label)))
+    .map((detail) => detail.value)
+
+  return toWords(
+    [product.name, product.focus, product.category, product.description, product.format, category.title, ...details].join(' '),
+  )
+}
+
+function FilterButton({ isActive, onClick, children }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={isActive}
+      onClick={onClick}
+      className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border px-4 font-semibold transition-colors ${
+        isActive
+          ? 'border-[#003F7D] bg-[#003F7D] text-white'
+          : 'border-[#5C6F9E]/35 bg-white text-[#003F7D] hover:border-[#003F7D]'
+      }`}
+    >
+      {children}
+    </button>
   )
 }
 
@@ -35,51 +69,145 @@ function ProductCatalogPage() {
   const { t } = useTranslation()
   const products = t('products.items', { returnObjects: true })
   const categories = t('products.categories', { returnObjects: true })
-  const labels = {
-    cta: t('products.cta'),
-    imagePlaceholder: t('products.imagePlaceholder'),
-    speciesLabel: t('products.speciesLabel'),
-    animalGroups: t('products.animalGroups', { returnObjects: true }),
+  const [filters, setFilters] = useState(() => readFilters(categories))
+  const { query, form, line } = filters
+
+  const updateFilters = (changes) => {
+    const next = { ...filters, ...changes }
+    setFilters(next)
+    writeFilters(next)
   }
 
+  // Footer links point to a line of this same page, which only changes the hash.
+  useEffect(() => {
+    const syncFromAddress = () => {
+      setFilters(readFilters(categories))
+      window.scrollTo({ top: 0 })
+    }
+
+    window.addEventListener('hashchange', syncFromAddress)
+    return () => window.removeEventListener('hashchange', syncFromAddress)
+  }, [categories])
+
+  const catalog = useMemo(
+    () =>
+      categories.map((category) => ({
+        category,
+        entries: category.productSlugs
+          .map((slug) => products.find((product) => product.slug === slug))
+          .filter(Boolean)
+          .map((product) => ({ product, words: getSearchWords(product, category) })),
+      })),
+    [categories, products],
+  )
+
+  const terms = toWords(query)
+  const groups = catalog
+    .filter(({ category }) => !line || category.id === line)
+    .map(({ category, entries }) => ({
+      category,
+      products: entries
+        .filter(({ product }) => !form || getProductForm(product.slug) === form)
+        .filter(({ words }) => terms.every((term) => words.some((word) => word.startsWith(term))))
+        .map(({ product }) => product),
+    }))
+    .filter((group) => group.products.length > 0)
+
+  const total = groups.reduce((sum, group) => sum + group.products.length, 0)
+  const hasFilters = Boolean(query || form || line)
+  const clearFilters = () => updateFilters({ query: '', form: '', line: '' })
+
   return (
-    <main className="bg-[#F4F7FB]">
-      <section className="relative overflow-hidden bg-[#FFFFFF]">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_14%_18%,#5C6F9E24,transparent_32%),linear-gradient(135deg,#FFFFFF_0%,#F4F7FB_62%,#FFFFFF_100%)]" />
-        <div className="relative mx-auto max-w-7xl px-6 py-24 md:py-32 lg:px-8">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-[#5C6F9E]">
-            {t('products.catalogEyebrow')}
-          </p>
-          <h1 className="mt-5 max-w-5xl text-5xl font-bold tracking-tight text-[#002F63] md:text-6xl lg:text-7xl">
-            {t('products.catalogTitle')}
-          </h1>
-          <p className="mt-7 max-w-3xl text-lg leading-8 text-[#5C6F9E] md:text-xl md:leading-9">
-            {t('products.catalogDescription')}
-          </p>
-          <div className="mt-10 flex flex-wrap gap-3">
-            {categories.map((category) => (
-              <a
-                key={category.id}
-                href={`#${category.id}`}
-                className="inline-flex items-center gap-2 rounded-full border border-[#5C6F9E]/25 bg-[#FFFFFF] px-3 py-2 text-sm font-bold text-[#003F7D] shadow-sm shadow-[#002F63]/5 transition duration-300 hover:-translate-y-0.5 hover:border-[#003F7D] hover:shadow-md"
+    <main className="bg-white">
+      <PageHeader title={t('products.catalogTitle')} description={t('products.catalogDescription')} />
+
+      <section className="border-b border-[#5C6F9E]/25">
+        <div className="mx-auto max-w-7xl px-6 pb-8 pt-8 md:pt-10 lg:px-8">
+          <div role="search" className="grid gap-4 sm:grid-cols-[1fr_16rem]">
+            <label className="grid gap-1.5 font-semibold">
+              {t('products.filters.search')}
+              <input
+                type="search"
+                value={query}
+                onChange={(event) => updateFilters({ query: event.target.value })}
+                placeholder={t('products.filters.placeholder')}
+                className="h-12 w-full rounded-xl border border-[#5C6F9E]/50 bg-white px-4 text-lg font-normal placeholder:text-[#5C6F9E]"
+              />
+            </label>
+            <label className="grid gap-1.5 font-semibold">
+              {t('products.filters.form')}
+              <select
+                value={form}
+                onChange={(event) => updateFilters({ form: event.target.value, line: '' })}
+                className="h-12 w-full rounded-xl border border-[#5C6F9E]/50 bg-white px-3 text-lg font-normal"
               >
-                <CategoryIcon type={category.icon} size="2xs" />
-                <span>{category.navLabel || category.title}</span>
-              </a>
+                <option value="">{t('products.filters.allForms')}</option>
+                {productForms.map((item) => (
+                  <option key={item} value={item}>{t(`products.filters.forms.${item}`)}</option>
+                ))}
+              </select>
+            </label>
+          </div>
+
+          <div
+            role="group"
+            aria-label={t('products.filters.line')}
+            className="-mx-6 mt-5 flex gap-2 overflow-x-auto px-6 py-1 [scrollbar-width:none] lg:mx-0 lg:flex-wrap lg:px-0"
+          >
+            <FilterButton isActive={!line} onClick={() => updateFilters({ line: '' })}>
+              {t('products.filters.all')}
+            </FilterButton>
+            {categories.map((category) => (
+              <FilterButton
+                key={category.id}
+                isActive={line === category.id}
+                onClick={() => updateFilters({ line: line === category.id ? '' : category.id, form: '' })}
+              >
+                {category.navLabel}
+              </FilterButton>
             ))}
           </div>
         </div>
       </section>
 
-      <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
-        {categories.map((category) => (
-          <ProductCategorySection
-            key={category.id}
-            category={category}
-            products={getProductsBySlug(products, category.productSlugs)}
-            labels={labels}
-          />
+      <div className="mx-auto max-w-7xl px-6 pb-20 pt-6 lg:px-8">
+        <div className="flex min-h-11 items-center justify-between gap-4">
+          <p role="status" className="font-semibold text-[#5C6F9E]">{t('products.filters.results', { count: total })}</p>
+          {hasFilters && total > 0 && (
+            <button type="button" onClick={clearFilters} className="min-h-11 font-bold text-[#003F7D] underline underline-offset-4">
+              {t('products.filters.clear')}
+            </button>
+          )}
+        </div>
+
+        {groups.map(({ category, products: groupProducts }) => (
+          <section key={category.id} className="mt-6 pb-8 lg:pb-10">
+            <h2 className="text-3xl font-bold tracking-tight md:text-4xl">{category.title}</h2>
+            <p className="mt-2 max-w-2xl text-lg leading-7 text-[#5C6F9E]">{category.description}</p>
+            <ul className="mt-6 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
+              {groupProducts.map((product) => (
+                <li key={product.slug}>
+                  <ProductCard product={product} />
+                </li>
+              ))}
+            </ul>
+          </section>
         ))}
+
+        {total === 0 && (
+          <div className="py-14">
+            <h2 className="text-2xl font-bold">{t('products.filters.emptyTitle')}</h2>
+            <p className="mt-3 max-w-xl text-lg leading-8 text-[#5C6F9E]">{t('products.filters.emptyDescription')}</p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <button type="button" onClick={clearFilters} className="min-h-12 rounded-full bg-[#003F7D] px-6 font-bold text-white transition-colors hover:bg-[#002F63]">
+                {t('products.filters.clear')}
+              </button>
+              <a href="/#contacto" className="inline-flex min-h-12 items-center rounded-full border border-[#5C6F9E]/50 bg-white px-6 font-bold text-[#003F7D] transition-colors hover:border-[#003F7D]">
+                {t('products.filters.ask')}
+              </a>
+            </div>
+          </div>
+        )}
       </div>
     </main>
   )

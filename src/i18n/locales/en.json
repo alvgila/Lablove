@@ -12,7 +12,10 @@
     "export": "Foreign trade",
     "professionalArea": "Professional area",
     "contact": "Contact",
-    "cta": "Request consultation"
+    "cta": "Request consultation",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "main": "Main navigation"
   },
   "language": {
     "label": "Language",
@@ -25,44 +28,41 @@
     "description": "LOVE Sudamericana formulates and manufactures products for ocular care in small and large animals, with a plant dedicated exclusively to animal ophthalmology.",
     "primaryCta": "View products",
     "secondaryCta": "Professional area",
-    "imageAlt": "Veterinary professional examining a dog's eye",
-    "catImageAlt": "Veterinary ocular evaluation in a feline",
-    "horseImageAlt": "Veterinary ocular evaluation in an equine",
-    "slideButton": "View banner image {{number}}",
     "cardTitle": "Specialists in animal ocular health",
-    "cardDescription": "From clinics to the field, solutions for every ocular need."
+    "cardDescription": "From clinics to the field, solutions for every ocular need.",
+    "shelfLabel": "Our products",
+    "facts": [
+      {
+        "value": "Dedicated plant",
+        "label": "exclusively for animal ophthalmology"
+      },
+      {
+        "value": "GMP and ISO",
+        "label": "standards guiding our processes"
+      },
+      {
+        "value": "Latin America and Asia",
+        "label": "international presence"
+      }
+    ],
+    "shelfPrevious": "See previous products",
+    "shelfNext": "See more products",
+    "yearsCaption": "years of experience",
+    "yearsNumber": "70+",
+    "yearsDetail": "in research and development of veterinary ophthalmic solutions",
+    "eyeAlt": "Veterinary eye care for a horse, a dog, a cow and a cat"
   },
   "about": {
-    "eyebrow": "About",
     "title": "Ophthalmic specialization with international projection",
     "paragraphs": [
       "LOVE Sudamericana develops and manufactures veterinary ophthalmic products with a technical, specific approach focused on real clinical and production needs.",
-      "Our processes are supported by GMP and ISO standards, integrating quality, documentation, and traceability from development to commercial availability.",
-      "With presence in Latin America and Asia, we support veterinarians, distributors, and institutions seeking reliable ophthalmic solutions for small and large animals."
-    ],
-    "stats": [
-      {
-        "value": "GMP",
-        "label": "good manufacturing practices"
-      },
-      {
-        "value": "ISO",
-        "label": "quality management"
-      },
-      {
-        "value": "LATAM + Asia",
-        "label": "international presence"
-      }
+      "We integrate quality, documentation, and traceability from development to commercial availability, so veterinarians, distributors, and institutions can rely on our ophthalmic solutions for small and large animals."
     ]
   },
   "products": {
-    "eyebrow": "Products",
     "title": "Veterinary ophthalmic portfolio",
     "homeTitle": "Ophthalmic solutions for every veterinary challenge",
-    "homeDescription": "A specialized portfolio to support clinical and production practice: lubrication, infections, inflammation, hygiene, diagnostics, and support therapies for small and large animals.",
     "viewAll": "View full catalog",
-    "categoryCta": "Explore line",
-    "catalogEyebrow": "Product catalog",
     "catalogTitle": "Ophthalmic catalog for veterinary practice",
     "catalogDescription": "Explore the complete portfolio of medicines, materials, and ophthalmic products from LOVE Sudamericana.",
     "cta": "View full sheet",
@@ -974,16 +974,37 @@
       "variantBottle2": "Bottle 2",
       "variantPack": "Pack",
       "variantPackValue": "12 units",
-      "ciclocellVariantsTitle": "Concentrations and presentation"
+      "ciclocellVariantsTitle": "Concentrations and presentation",
+      "askCta": "Ask about this product",
+      "related": "Other products in this line"
     },
     "metaLabels": {
       "focus": "Primary use",
       "format": "Form",
       "presentation": "Presentation"
+    },
+    "filters": {
+      "search": "Search products",
+      "placeholder": "Name, ingredient or indication",
+      "line": "Line",
+      "all": "All lines",
+      "form": "Form",
+      "allForms": "All",
+      "forms": {
+        "drops": "Drops",
+        "ointment": "Ointments and creams",
+        "spray": "Spray",
+        "other": "Eye wash and diagnostics"
+      },
+      "results_one": "{{count}} product",
+      "results_other": "{{count}} products",
+      "clear": "Clear filters",
+      "emptyTitle": "No products match your search",
+      "emptyDescription": "Try another word or clear the filters. You can also ask us directly.",
+      "ask": "Send an inquiry"
     }
   },
   "professionalArea": {
-    "eyebrow": "Professional area",
     "title": "Technical information and professional inquiries",
     "description": "Technical sheets, presentations, and commercial guidance for veterinarians, clinics, distributors, and institutions.",
     "cta": "Send inquiry",
@@ -995,16 +1016,9 @@
     ]
   },
   "distributors": {
-    "eyebrow": "Commercial network",
     "title": "Distributors by country and zone",
     "description": "Find the right contact to ask about availability, presentations, and access to LOVE products in your region.",
-    "zoneCount": "{{count}} zones",
-    "labels": {
-      "country": "Country",
-      "zone": "Zone"
-    },
     "export": {
-      "eyebrow": "Foreign trade",
       "title": "Distribution and commercial representation",
       "description": "For inquiries about adding LOVE products, international availability, or coverage in new territories, our foreign trade team can guide the corresponding contact.",
       "cta": "Ask about distribution"
@@ -1012,51 +1026,58 @@
   },
   "export": {
     "eyebrow": "Foreign trade",
-    "title": "Do you want to represent LOVE in your country?",
-    "description": "We are looking for distributors and importers connected to the veterinary channel to develop our ophthalmic line in new markets.",
+    "title": "Bring the LOVE ophthalmic line to your country",
+    "description": "We are looking for distributors and importers with access to the veterinary channel. You know your market; we bring a complete line and more than 70 years of experience in animal eye health.",
     "primaryCta": "I want to represent LOVE",
-    "secondaryCta": "",
-    "contactBox": {
-      "eyebrow": "LOVE representation",
-      "title": "A specialized line for the veterinary channel",
-      "description": "Veterinary ophthalmic products for clinics, field distributors, and companies with territorial coverage.",
-      "items": [
-        "Veterinary distribution",
-        "Import and representation",
-        "Territorial coverage"
-      ],
-      "cta": ""
-    },
-    "highlights": {
+    "catalogCta": "View catalog",
+    "reasons": {
+      "title": "A complete category under a single brand",
+      "description": "To diagnose, treat, and care for the eye, your customers find everything in the same line.",
       "items": [
         {
-          "title": "Specialized portfolio",
-          "description": "Medicines, materials, and ophthalmic products organized by indication."
+          "title": "{{products}} products in {{lines}} lines",
+          "description": "Lubricants, antibiotics, anti-inflammatories, hygiene, diagnostics, and complementary treatments."
         },
         {
-          "title": "Small and large animals",
-          "description": "Lines for veterinary clinics, field distributors, and production channels."
+          "title": "From the clinic to the field",
+          "description": "One line for small and large animals, reaching clinics, veterinary stores, and producers."
         },
         {
-          "title": "Commercial support",
-          "description": "Product information, presentations, and availability to add the line."
+          "title": "Specialists, not generalists",
+          "description": "We formulate and manufacture in a plant dedicated exclusively to animal ophthalmology."
         },
         {
-          "title": "Country representation",
-          "description": "Commercial development focused on new markets and coverage areas."
+          "title": "Information ready to sell with",
+          "description": "Every product has a data sheet with indications, dosage, and formula, in Spanish and English."
         }
       ]
     },
-    "approach": {
-      "eyebrow": "Commercial partner",
-      "title": "Veterinary ophthalmic portfolio for new markets",
-      "description": "Designed for companies already operating in the veterinary channel and looking to build a serious representation with a differentiated line of medicines, materials, and ophthalmic products.",
-      "quote": "",
-      "cta": ""
-    }
+    "steps": [
+      {
+        "title": "Tell us who you are",
+        "description": "Your company, your country, and the veterinary channels you already serve."
+      },
+      {
+        "title": "We choose the line",
+        "description": "Together we see which products fit your market and what documentation is needed."
+      },
+      {
+        "title": "We build the proposal",
+        "description": "We define presentations, availability, and commercial terms."
+      }
+    ],
+    "form": {
+      "title": "Let’s talk about your market",
+      "description": "Leave us your details and the foreign trade team will get in touch with you. Here is what comes next:",
+      "company": "Company",
+      "country": "Country",
+      "message": "Tell us about your company",
+      "submit": "I want to represent LOVE",
+      "subject": "LOVE representation"
+    },
+    "pictureAlt": "World map with routes from Argentina to Latin America and Asia"
   },
   "contact": {
-    "eyebrow": "Contact",
     "title": "Inquiries and availability",
     "description": "Complete the form and our team will contact you about technical information, stock, distribution, or access to materials.",
     "email": "contacto@lovesudamericana.com",
@@ -1103,10 +1124,33 @@
         "label": "Individual"
       }
     ],
-    "privacy": "I accept that my data may be used to respond to this inquiry."
+    "privacy": "I accept that my data may be used to respond to this inquiry.",
+    "directTitle": "You can also write to us",
+    "sentTitle": "One more step: send the email",
+    "sentDescription": "We prepared your inquiry in your email app. If it didn’t open, copy the message and send it to {{email}}.",
+    "copy": "Copy message",
+    "copied": "Message copied",
+    "copyError": "Couldn’t copy. Select the text and copy it.",
+    "productMessage": "I would like to receive information about {{product}}."
   },
   "footer": {
     "description": "Veterinary pharmaceutical laboratory with an exclusive plant for animal ophthalmology.",
-    "copyright": "© 2026 LOVE Sudamericana. All rights reserved."
+    "copyright": "© 2026 LOVE Sudamericana. All rights reserved.",
+    "explore": "Site",
+    "lines": "Product lines",
+    "contact": "Contact",
+    "general": "General inquiries",
+    "export": "International trade"
+  },
+  "meta": {
+    "home": {
+      "title": "LOVE Sudamericana | Veterinary ophthalmology",
+      "description": "Laboratory specialized in veterinary ophthalmic medicines for small and large animals. Over 70 years of experience and a dedicated plant."
+    }
+  },
+  "notFound": {
+    "title": "We couldn’t find this page",
+    "description": "The link may have changed. You can go back to the home page or browse the catalog.",
+    "home": "Go to home page"
   }
 }

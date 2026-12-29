@@ -1,102 +1,106 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import heroCatImage from '../assets/stock/hero-cat.jpeg'
-import heroDogImage from '../assets/stock/hero-dog.jpeg'
-import heroHorseImage from '../assets/stock/hero-horse.jpeg'
+import heroCatImage from '../assets/stock/hero-cat.webp'
+import heroCowImage from '../assets/stock/hero-cow.webp'
+import heroDogImage from '../assets/stock/hero-dog.webp'
+import heroHorseImage from '../assets/stock/hero-horse.webp'
+import BrandFacts from './BrandFacts'
+import ProductArc from './ProductArc'
 
-const heroSlides = [
-  { image: heroDogImage, altKey: 'hero.imageAlt', position: 'object-[42%_50%]' },
-  { image: heroCatImage, altKey: 'hero.catImageAlt', position: 'object-center' },
-  { image: heroHorseImage, altKey: 'hero.horseImageAlt', position: 'object-center' },
+const slides = [
+  { id: 'horse', image: heroHorseImage, position: '50% 38%' },
+  { id: 'dog', image: heroDogImage, position: '50% 8%' },
+  { id: 'cow', image: heroCowImage, position: '50% 50%' },
+  { id: 'cat', image: heroCatImage, position: '50% 45%' },
 ]
+const slideDuration = 6000
+
+function EyeWindow() {
+  const { t } = useTranslation()
+  const [active, setActive] = useState(0)
+  const [isPaused, setIsPaused] = useState(false)
+
+  useEffect(() => {
+    if (isPaused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
+
+    const interval = window.setInterval(() => setActive((current) => (current + 1) % slides.length), slideDuration)
+    return () => window.clearInterval(interval)
+  }, [isPaused])
+
+  return (
+    <div className="mx-auto w-full max-w-xl lg:max-w-none">
+      <div className="relative">
+        <svg width="0" height="0" className="absolute" aria-hidden="true">
+          <clipPath id="eye-clip" clipPathUnits="objectBoundingBox">
+            <path d="M0 .52C.17 .2 .36 0 .55 0 .73 0 .88 .22 1 .5 .85 .78 .69 1 .5 1 .3 1 .13 .8 0 .52Z" />
+          </clipPath>
+        </svg>
+        <svg
+          viewBox="0 0 600 380"
+          className="pointer-events-none absolute -top-[13%] left-0 w-full"
+          fill="#5C6F9E"
+          aria-hidden="true"
+        >
+          <path d="M0 196C92 62 206 0 326 0c110 0 208 82 274 190C528 92 432 34 328 34 206 34 98 92 0 196Z" />
+        </svg>
+        <div
+          role="img"
+          aria-label={t('hero.eyeAlt')}
+          onMouseEnter={() => setIsPaused(true)}
+          onMouseLeave={() => setIsPaused(false)}
+          className="eye-shape relative aspect-[600/380] bg-[#5C6F9E]"
+        >
+          {slides.map((slide, index) => (
+            <img
+              key={slide.id}
+              src={slide.image}
+              alt=""
+              style={{ objectPosition: slide.position }}
+              className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[1200ms] ${
+                active === index ? 'opacity-100' : 'opacity-0'
+              }`}
+            />
+          ))}
+        </div>
+      </div>
+    </div>
+  )
+}
 
 function Hero() {
   const { t } = useTranslation()
-  const [activeSlide, setActiveSlide] = useState(0)
-
-  useEffect(() => {
-    const interval = window.setInterval(() => {
-      setActiveSlide((current) => (current + 1) % heroSlides.length)
-    }, 4500)
-
-    return () => window.clearInterval(interval)
-  }, [])
 
   return (
-    <section id="inicio" className="relative overflow-hidden bg-[#F4F7FB]">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_16%_18%,#5C6F9E33,transparent_34%),radial-gradient(circle_at_86%_16%,#003F7D1F,transparent_32%),linear-gradient(135deg,#FFFFFF_0%,#F4F7FB_52%,#FFFFFF_100%)]" />
-      <div className="absolute left-0 top-0 h-px w-full bg-[#5C6F9E]/20" />
-      <div className="relative mx-auto grid max-w-7xl items-center gap-16 px-6 py-28 md:py-36 lg:grid-cols-[0.95fr_1.05fr] lg:px-8 lg:py-40">
-        <div className="max-w-3xl">
-          <p className="mb-7 inline-flex rounded-full border border-[#5C6F9E]/30 bg-[#FFFFFF]/90 px-5 py-2.5 text-sm font-bold uppercase tracking-[0.18em] text-[#003F7D] shadow-sm">
-            {t('hero.eyebrow')}
-          </p>
-          <h1 className="text-5xl font-bold leading-[1.02] tracking-tight text-[#002F63] md:text-6xl lg:text-7xl xl:text-8xl">
-            {t('hero.title')}
-          </h1>
-          <p className="mt-8 max-w-2xl text-lg leading-8 text-[#5C6F9E] md:text-xl md:leading-9">
-            {t('hero.description')}
-          </p>
-          <div className="mt-12 flex flex-col gap-4 sm:flex-row">
-            <a
-              href="/productos"
-              className="inline-flex justify-center rounded-full bg-[#003F7D] px-8 py-4 text-sm font-bold text-[#FFFFFF] shadow-xl shadow-[#003F7D]/25 transition duration-300 hover:-translate-y-0.5 hover:bg-[#002F63] hover:shadow-2xl hover:shadow-[#003F7D]/30"
-            >
-              {t('hero.primaryCta')}
-            </a>
-            <a
-              href="#area-profesional"
-              className="inline-flex justify-center rounded-full border border-[#5C6F9E]/40 bg-[#FFFFFF]/90 px-8 py-4 text-sm font-bold text-[#003F7D] shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-[#003F7D] hover:bg-[#FFFFFF] hover:shadow-lg"
-            >
-              {t('hero.secondaryCta')}
-            </a>
-          </div>
-        </div>
-
-        <div className="relative">
-          <div className="absolute -inset-6 rounded-[2.5rem] bg-[#003F7D]/10 blur-2xl" />
-          <div className="relative overflow-hidden rounded-[2rem] border border-[#FFFFFF] bg-[#F4F7FB] shadow-2xl shadow-[#002F63]/20">
-            {heroSlides.map((slide, index) => (
-              <img
-                key={slide.altKey}
-                src={slide.image}
-                alt={t(slide.altKey)}
-                className={`h-[420px] w-full object-cover transition-opacity duration-700 md:h-[560px] ${slide.position} ${
-                  activeSlide === index ? 'opacity-100' : 'absolute inset-0 opacity-0'
-                }`}
-              />
-            ))}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#002F63]/30 via-transparent to-transparent" />
-            <div className="absolute bottom-5 left-5 hidden max-w-[20rem] gap-2 rounded-2xl border border-[#FFFFFF]/30 bg-[#002F63]/92 p-5 text-[#FFFFFF] shadow-[0_18px_50px_#002F6340] backdrop-blur md:grid">
-              <p className="text-lg font-bold leading-6">{t('hero.cardTitle')}</p>
-              <p className="text-sm leading-6 text-[#E7EEF8]">
-                {t('hero.cardDescription')}
-              </p>
-            </div>
-            <div className="absolute bottom-5 right-5 flex items-end justify-end">
-              <div className="flex rounded-full border border-[#FFFFFF]/60 bg-[#FFFFFF]/85 p-1.5 shadow-sm backdrop-blur">
-                {heroSlides.map((slide, index) => (
-                  <button
-                    key={slide.altKey}
-                    type="button"
-                    aria-label={t('hero.slideButton', { number: index + 1 })}
-                    onClick={() => setActiveSlide(index)}
-                    className={`h-2.5 rounded-full transition-all duration-300 ${
-                      activeSlide === index ? 'w-7 bg-[#003F7D]' : 'w-2.5 bg-[#5C6F9E]/35 hover:bg-[#5C6F9E]/60'
-                    }`}
-                  />
-                ))}
-              </div>
+    <section id="inicio" className="bg-white">
+      <div className="overflow-hidden bg-[#002F63] text-white">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-10 pt-12 lg:grid-cols-[1fr_1.1fr] lg:gap-14 lg:px-8 lg:pb-10 lg:pt-16">
+          <div>
+            <h1 className="text-balance text-[2.6rem] font-bold leading-[1.05] tracking-tight md:text-6xl">
+              {t('hero.title')}
+            </h1>
+            <p className="mt-6 max-w-xl text-lg leading-8 text-[#D5DFF2]">{t('hero.description')}</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a
+                href="/productos"
+                className="rounded-full bg-white px-7 py-3.5 font-bold text-[#002F63] transition-colors hover:bg-[#D5DFF2]"
+              >
+                {t('hero.primaryCta')}
+              </a>
+              <a
+                href="#contacto"
+                className="rounded-full border border-white/50 px-7 py-3.5 font-bold text-white transition-colors hover:border-white hover:bg-white/10"
+              >
+                {t('professionalArea.cta')}
+              </a>
             </div>
           </div>
-          <div className="mt-4 rounded-2xl border border-[#5C6F9E]/20 bg-[#002F63] p-5 text-[#FFFFFF] shadow-[0_18px_50px_#002F6320] md:hidden">
-            <p className="text-lg font-bold leading-6">{t('hero.cardTitle')}</p>
-            <p className="mt-2 text-sm leading-6 text-[#E7EEF8]">
-              {t('hero.cardDescription')}
-            </p>
-          </div>
+          <EyeWindow />
         </div>
       </div>
+
+      <ProductArc />
+
+      <BrandFacts />
     </section>
   )
 }
