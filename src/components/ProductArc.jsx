@@ -111,12 +111,7 @@ function ProductArc() {
   }
 
   return (
-    <div role="group" aria-roledescription="carousel" aria-label={t('hero.shelfLabel')} className="relative isolate overflow-x-clip">
-      <div
-        className="absolute inset-x-0 -top-1 h-[108px] bg-[#002F63] sm:h-[132px] lg:h-[168px]"
-        style={{ borderRadius: '0 0 50% 50% / 0 0 100% 100%' }}
-      />
-
+    <div role="group" aria-roledescription="carousel" aria-label={t('hero.shelfLabel')} className="relative isolate -mt-[104px] overflow-x-clip sm:-mt-[128px] lg:-mt-[92px]">
       {/* The link under the arc gives the same access without repeating every product. */}
       <div
         aria-hidden="true"

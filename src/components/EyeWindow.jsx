@@ -79,7 +79,7 @@ function EyeWindow() {
 
   return (
     <svg
-      viewBox="54 222 855 574"
+      viewBox="54 202 855 594"
       role="img"
       aria-label={t('hero.eyeAlt')}
       onMouseEnter={() => setIsPaused(true)}
@@ -97,10 +97,10 @@ function EyeWindow() {
         <stop offset="1" stopColor="#9DB5DC" />
       </radialGradient>
 
-      {/* White curves of the logo, much thinner than there. */}
+      {/* White curves of the logo, the ones on the sides a little thinner than there. They go under the eye so no line shows between them. */}
       <path
         fill="#fff"
-        d="M57 405C138 270 285 212 450 232 290 232 150 290 57 405ZM57 405C130 495 185 605 188 710 189 742 184 768 173 796H152C167 766 172 738 170 706 165 606 116 500 57 405ZM800 520C710 590 678 680 667 796H688C694 692 728 594 800 520Z"
+        d="M57 405V336C150 252 290 190 445 232L450 250C300 250 160 310 57 405ZM57 405L200 560V796H130C149 764 154 736 152 704 147 604 108 500 57 405ZM800 520L640 600V796H708C712 692 738 594 800 520Z"
       />
       {/* Dark shape of the logo, here in its lighter blue to stand out from the background. */}
       <path
