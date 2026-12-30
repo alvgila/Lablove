@@ -402,8 +402,6 @@
         "description": "Micronized ophthalmic spray for infectious processes in large animals, without corticosteroid.",
         "imageAlt": "Pinkeye without corticosteroid product photo",
         "species": [
-          "Canine",
-          "Feline",
           "Equine",
           "Bovine"
         ],
@@ -437,8 +435,6 @@
         "description": "Micronized ophthalmic spray for infectious processes with inflammatory components in large animals.",
         "imageAlt": "Pinkeye with corticosteroid product photo",
         "species": [
-          "Canine",
-          "Feline",
           "Equine",
           "Bovine"
         ],

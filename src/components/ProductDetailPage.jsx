@@ -181,15 +181,13 @@ function ProductDetailPage({ slug }) {
         </nav>
 
         <div className="mt-4 grid gap-8 lg:grid-cols-2 lg:items-center lg:gap-14">
-          <div className="overflow-hidden rounded-3xl bg-[#EAEFF8]">
-            <img
-              src={productImages[product.slug]}
-              alt={product.imageAlt}
-              width="800"
-              height="600"
-              className="aspect-[4/3] w-full scale-110 object-contain"
-            />
-          </div>
+          <img
+            src={productImages[product.slug]}
+            alt={product.imageAlt}
+            width="800"
+            height="600"
+            className="aspect-[4/3] w-full object-contain lg:scale-110"
+          />
 
           <div>
             <h1 className="text-balance text-4xl font-bold leading-tight tracking-tight md:text-5xl">{product.name}</h1>
@@ -222,7 +220,7 @@ function ProductDetailPage({ slug }) {
         <section className="border-t border-[#5C6F9E]/25">
           <div className="mx-auto max-w-7xl px-6 py-14 lg:px-8">
             <h2 className="text-2xl font-bold tracking-tight md:text-3xl">{labels.related}</h2>
-            <ul className="mt-6 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+            <ul className="mt-6 grid gap-x-6 gap-y-2 sm:grid-cols-2 sm:gap-y-10 lg:grid-cols-4">
               {related.map((item) => (
                 <li key={item.slug}><ProductCard product={item} /></li>
               ))}

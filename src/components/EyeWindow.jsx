@@ -97,15 +97,15 @@ function EyeWindow() {
         <stop offset="1" stopColor="#9DB5DC" />
       </radialGradient>
 
-      {/* White curves of the logo, the ones on the sides a little thinner than there. They go under the eye so no line shows between them. */}
+      {/* White shadow of the eye: the white curves of the logo joined in one piece that goes around it in a continuous curve: only the eye has the step, two of them looked like a lightning bolt. On the left it is as in the logo: cut straight on top and starting from a point below. On the right it thins out until it disappears at the tip. */}
       <path
         fill="#fff"
-        d="M57 405V336C150 252 290 190 445 232L450 250C300 250 160 310 57 405ZM57 405L200 560V796H130C149 764 154 736 152 704 147 604 108 500 57 405ZM800 520L640 600V796H708C712 692 738 594 800 520Z"
+        d="M57 405V338C150 256 285 209 418 209 474 209 522 221 565 234 690 272 806 351 906 438L780 480 851 477C780 540 730 660 722 802H86C121 766 135 736 134 692 131 596 100 500 57 405Z"
       />
-      {/* Dark shape of the logo, here in its lighter blue to stand out from the background. */}
+      {/* Dark shape of the logo, in the blue of the background. It runs past the bottom so no white line shows between the legs. */}
       <path
-        fill="#5C6F9E"
-        d="M57 405C150 290 290 232 450 232 487 232 524 235 560 240L552 260C675 293 795 350 906 438 868 458 832 494 800 520 710 590 678 680 667 796H173C184 768 189 742 188 710 185 605 130 495 57 405Z"
+        fill="#002F63"
+        d="M57 405C150 290 290 232 450 232 487 232 524 235 560 240L552 260C675 293 795 350 906 438 868 458 832 494 800 520 710 590 678 680 667 796V810H173V796C184 768 189 742 188 710 185 605 130 495 57 405Z"
       />
 
       <g clipPath="url(#eye-opening)">

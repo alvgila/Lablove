@@ -11,7 +11,7 @@ function DistributorsPage() {
 
   return (
     <main className="bg-white">
-      <PageHeader title={t('distributors.title')} description={t('distributors.description')}>
+      <PageHeader title={t('distributors.title')} description={t('distributors.description')} showEye>
         {listedDistributors.length > 1 && (
           <div className="mt-8 flex flex-wrap gap-2">
             {listedDistributors.map((country) => (

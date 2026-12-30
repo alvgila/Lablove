@@ -402,8 +402,6 @@
         "description": "Spray oftálmico para procesos infecciosos en grandes animales, sin corticoide.",
         "imageAlt": "Foto del producto Pinkeye sin corticoide",
         "species": [
-          "Caninos",
-          "Felinos",
           "Equinos",
           "Bovinos"
         ],
@@ -437,8 +435,6 @@
         "description": "Spray oftálmico para procesos infecciosos con componente inflamatorio en grandes animales.",
         "imageAlt": "Foto del producto Pinkeye con corticoide",
         "species": [
-          "Caninos",
-          "Felinos",
           "Equinos",
           "Bovinos"
         ],

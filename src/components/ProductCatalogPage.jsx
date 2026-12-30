@@ -4,6 +4,7 @@ import { getProductForm, productForms } from '../data/productForms'
 import { normalizeText } from '../utils'
 import PageHeader from './PageHeader'
 import ProductCard from './ProductCard'
+import ProductLineIcon from './ProductLineIcon'
 
 const paramNames = { query: 'q', form: 'forma' }
 
@@ -119,7 +120,7 @@ function ProductCatalogPage() {
 
   return (
     <main className="bg-white">
-      <PageHeader title={t('products.catalogTitle')} description={t('products.catalogDescription')} />
+      <PageHeader title={t('products.catalogTitle')} description={t('products.catalogDescription')} showEye />
 
       <section className="border-b border-[#5C6F9E]/25">
         <div className="mx-auto max-w-7xl px-6 pb-8 pt-8 md:pt-10 lg:px-8">
@@ -181,10 +182,15 @@ function ProductCatalogPage() {
         </div>
 
         {groups.map(({ category, products: groupProducts }) => (
-          <section key={category.id} className="mt-6 pb-8 lg:pb-10">
-            <h2 className="text-3xl font-bold tracking-tight md:text-4xl">{category.title}</h2>
-            <p className="mt-2 max-w-2xl text-lg leading-7 text-[#5C6F9E]">{category.description}</p>
-            <ul className="mt-6 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
+          <section key={category.id} className="border-t border-[#5C6F9E]/25 py-10 first-of-type:mt-4 lg:py-14">
+            <div className="flex items-center gap-4 md:gap-6">
+              <ProductLineIcon name={category.icon} className="h-10 w-10 shrink-0 self-start text-[#003F7D] md:h-16 md:w-16 md:self-center" />
+              <div>
+                <h2 className="text-3xl font-bold leading-tight tracking-tight md:text-4xl">{category.title}</h2>
+                <p className="mt-2 max-w-2xl text-lg leading-7 text-[#5C6F9E]">{category.description}</p>
+              </div>
+            </div>
+            <ul className="mt-6 grid gap-x-6 gap-y-2 sm:grid-cols-2 sm:gap-y-10 md:mt-8 lg:grid-cols-3 xl:grid-cols-4">
               {groupProducts.map((product) => (
                 <li key={product.slug}>
                   <ProductCard product={product} />
