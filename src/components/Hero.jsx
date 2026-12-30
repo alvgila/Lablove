@@ -9,9 +9,9 @@ function Hero() {
   return (
     <section id="inicio" className="bg-white">
       <div className="overflow-hidden bg-[#002F63] text-white">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-6 pb-16 pt-8 md:pt-12 lg:grid-cols-2 lg:gap-24 lg:px-8 lg:pb-24 lg:pt-20">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-6 pb-16 pt-10 lg:grid-cols-[1fr_1.15fr] lg:gap-14 lg:px-8 lg:pb-24 lg:pt-20">
           {/* On small screens the eye goes above the text. */}
-          <div className="lg:order-last">
+          <div className="-mx-4 sm:mx-auto sm:w-full sm:max-w-xl lg:order-last lg:max-w-none">
             <EyeWindow />
           </div>
           <div>

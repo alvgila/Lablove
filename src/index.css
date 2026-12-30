@@ -23,11 +23,6 @@ body {
   outline-offset: 3px;
 }
 
-/* Almond shape taken from the eye in the LOVE logo. */
-.eye-shape {
-  clip-path: url(#eye-clip);
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

@@ -5,24 +5,31 @@ import heroCowImage from '../assets/stock/hero-cow.webp'
 import heroDogImage from '../assets/stock/hero-dog.webp'
 import heroHorseImage from '../assets/stock/hero-horse.webp'
 
+// Coordinates of the logo. The iris is larger than there, so the lids cut it and the photo has more room.
+const iris = { x: 478, y: 441, radius: 212 }
+
+// focus: point of the photo, in fractions, that goes to the center of the iris.
 const slides = [
-  { id: 'horse', image: heroHorseImage, position: '50% 38%' },
-  { id: 'dog', image: heroDogImage, position: '50% 8%' },
-  { id: 'cow', image: heroCowImage, position: '50% 50%' },
-  { id: 'cat', image: heroCatImage, position: '50% 45%' },
-]
+  { id: 'horse', image: heroHorseImage, width: 500, height: 500, focus: [0.46, 0.45] },
+  { id: 'dog', image: heroDogImage, width: 500, height: 500, focus: [0.48, 0.36] },
+  { id: 'cow', image: heroCowImage, width: 537, height: 340, focus: [0.5, 0.5] },
+  { id: 'cat', image: heroCatImage, width: 500, height: 500, focus: [0.5, 0.48] },
+].map(({ width, height, focus, ...slide }) => ({
+  ...slide,
+  frame: { x: iris.x - focus[0] * width, y: iris.y - focus[1] * height, width, height },
+}))
 const slideDuration = 6000
 const closeDuration = 190
 const openDuration = 340
 
-// Both lids go from the left corner to the right one, in fractions of the box.
-const upperLid = [0.17, 0.2, 0.36, 0, 0.55, 0, 0.73, 0, 0.88, 0.22]
-const lowerLid = [0.13, 0.8, 0.3, 1, 0.5, 1, 0.69, 1, 0.85, 0.78]
+// Both lids go from the left corner to the right one.
+const upperLid = [240, 338, 345, 287, 455, 287, 575, 287, 680, 345]
+const lowerLid = [235, 545, 340, 595, 455, 595, 575, 595, 672, 545]
 
 // closed: 0 is wide open, 1 is the upper lid resting on the lower one.
 function getEyePath(closed) {
-  const lid = upperLid.map((value, index) => (value + (lowerLid[index] - value) * closed).toFixed(4))
-  return `M0 .52C${lid.join(' ')} 1 .5 .85 .78 .69 1 .5 1 .3 1 .13 .8 0 .52Z`
+  const lid = upperLid.map((value, index) => (value + (lowerLid[index] - value) * closed).toFixed(1))
+  return `M141 443C${lid.join(' ')} 772 443 672 545 575 595 455 595 340 595 235 545 141 443Z`
 }
 
 function EyeWindow() {
@@ -71,48 +78,53 @@ function EyeWindow() {
   }, [isPaused])
 
   return (
-    <div className="mx-auto w-full max-w-xl pt-[10.67%] lg:max-w-none">
-      <div className="relative">
-        <svg width="0" height="0" className="absolute" aria-hidden="true">
-          <clipPath id="eye-clip" clipPathUnits="objectBoundingBox">
-            <path d={getEyePath(0)} />
-          </clipPath>
-          <clipPath id="eye-opening" clipPathUnits="objectBoundingBox">
-            <path ref={openingRef} d={getEyePath(0)} />
-          </clipPath>
-        </svg>
-        {/* Fold of the lid: it starts and ends at the corners of the eye, as in the logo. */}
-        <svg
-          viewBox="0 -64 600 264"
-          className="pointer-events-none absolute -top-[16.84%] left-0 w-full"
-          fill="#5C6F9E"
-          aria-hidden="true"
-        >
-          <path d="M0 194C88 40 210-62 334-62 452-62 544 44 600 186 526 70 438-20 330-20 214-20 98 68 0 194Z" />
-        </svg>
-        <div
-          role="img"
-          aria-label={t('hero.eyeAlt')}
-          onMouseEnter={() => setIsPaused(true)}
-          onMouseLeave={() => setIsPaused(false)}
-          className="eye-shape relative aspect-[600/380] bg-[#24477F]"
-        >
-          <div className="absolute inset-0 [clip-path:url(#eye-opening)]">
-            {slides.map((slide, index) => (
-              <img
-                key={slide.id}
-                src={slide.image}
-                alt=""
-                style={{ objectPosition: slide.position }}
-                className={`absolute inset-0 h-full w-full object-cover ${active === index ? '' : 'invisible'}`}
-              />
-            ))}
-            {/* Soft shade the lid casts on the eye. */}
-            <div className="absolute inset-0 bg-gradient-to-b from-[#002F63]/45 to-transparent to-30%" />
-          </div>
-        </div>
-      </div>
-    </div>
+    <svg
+      viewBox="54 222 855 574"
+      role="img"
+      aria-label={t('hero.eyeAlt')}
+      onMouseEnter={() => setIsPaused(true)}
+      onMouseLeave={() => setIsPaused(false)}
+      className="block w-full"
+    >
+      <clipPath id="eye-opening">
+        <path ref={openingRef} d={getEyePath(0)} />
+      </clipPath>
+      <clipPath id="eye-iris">
+        <circle cx={iris.x} cy={iris.y} r={iris.radius} />
+      </clipPath>
+      <radialGradient id="eye-tint">
+        <stop offset="0.6" stopColor="#fff" />
+        <stop offset="1" stopColor="#9DB5DC" />
+      </radialGradient>
+
+      {/* White curves of the logo, much thinner than there. */}
+      <path
+        fill="#fff"
+        d="M57 405C138 270 285 212 450 232 290 232 150 290 57 405ZM57 405C130 495 185 605 188 710 189 742 184 768 173 796H152C167 766 172 738 170 706 165 606 116 500 57 405ZM800 520C710 590 678 680 667 796H688C694 692 728 594 800 520Z"
+      />
+      {/* Dark shape of the logo, here in its lighter blue to stand out from the background. */}
+      <path
+        fill="#5C6F9E"
+        d="M57 405C150 290 290 232 450 232 487 232 524 235 560 240L552 260C675 293 795 350 906 438 868 458 832 494 800 520 710 590 678 680 667 796H173C184 768 189 742 188 710 185 605 130 495 57 405Z"
+      />
+
+      <g clipPath="url(#eye-opening)">
+        <path fill="#fff" d={getEyePath(0)} />
+        <g clipPath="url(#eye-iris)">
+          {slides.map((slide, index) => (
+            <image
+              key={slide.id}
+              href={slide.image}
+              {...slide.frame}
+              preserveAspectRatio="none"
+              className={active === index ? '' : 'invisible'}
+            />
+          ))}
+          {/* Light photos would blend into the white of the eye without this tint on the edge. */}
+          <circle cx={iris.x} cy={iris.y} r={iris.radius} fill="url(#eye-tint)" className="mix-blend-multiply" />
+        </g>
+      </g>
+    </svg>
   )
 }
 
