@@ -100,7 +100,7 @@ function EyeWindow() {
       {/* White shadow of the eye: the white curves of the logo joined in one piece that goes around it in a continuous curve: only the eye has the step, two of them looked like a lightning bolt. On the left it is as in the logo: cut straight on top and starting from a point below. On the right it thins out until it disappears at the tip. */}
       <path
         fill="#fff"
-        d="M57 405V338C150 256 285 209 418 209 474 209 522 221 565 234 690 272 806 351 906 438L780 480 851 477C780 540 730 660 722 802H86C121 766 135 736 134 692 131 596 100 500 57 405Z"
+        d="M57 405V338C150 256 285 209 418 209 474 209 522 221 565 234 690 272 806 351 906 438L780 480 851 477C780 540 730 660 722 802H650V700H200V802H86C121 766 135 736 134 692 131 596 100 500 57 405Z"
       />
       {/* Dark shape of the logo, in the blue of the background. It runs past the bottom so no white line shows between the legs. */}
       <path

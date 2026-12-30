@@ -61,7 +61,7 @@ function Navbar({ currentPage }) {
             <LanguageSwitcher />
             <button
               type="button"
-              className="grid h-11 w-11 place-items-center rounded-full text-[#002F63] transition-colors hover:bg-[#F4F7FB] lg:hidden"
+              className="grid h-11 w-11 place-items-center rounded-lg text-[#002F63] lg:hidden"
               aria-label={t(isOpen ? 'nav.menuClose' : 'nav.menuOpen')}
               aria-expanded={isOpen}
               aria-controls="mobile-menu"

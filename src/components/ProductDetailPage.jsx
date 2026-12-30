@@ -149,7 +149,7 @@ function ProductDetailPage({ slug }) {
       <main className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
         <h1 className="text-4xl font-bold">{labels.notFoundTitle}</h1>
         <p className="mt-4 text-lg text-[#5C6F9E]">{labels.notFoundDescription}</p>
-        <a href="/productos" className="mt-8 inline-flex rounded-full bg-[#003F7D] px-7 py-3.5 font-bold text-white">
+        <a href="/productos" className="btn mt-8">
           {labels.backToCatalog}
         </a>
       </main>
@@ -202,7 +202,7 @@ function ProductDetailPage({ slug }) {
             </dl>
             <a
               href={`/?producto=${product.slug}#contacto`}
-              className="mt-8 inline-flex min-h-12 items-center rounded-full bg-[#003F7D] px-7 font-bold text-white transition-colors hover:bg-[#002F63]"
+              className="btn mt-8"
             >
               {labels.askCta}
             </a>

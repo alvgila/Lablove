@@ -42,10 +42,10 @@ function ArrowButton({ direction, label, onClick }) {
       type="button"
       aria-label={label}
       onClick={onClick}
-      className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-[#5C6F9E]/40 bg-white text-[#003F7D] transition-colors hover:border-[#003F7D] hover:bg-[#003F7D] hover:text-white"
+      className="btn btn-soft w-13 shrink-0 px-0"
     >
-      <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d={direction === 'left' ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7'} />
+      <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d={direction === 'left' ? 'M20 12H4M11 5l-7 7 7 7' : 'M4 12h16M13 5l7 7-7 7'} />
       </svg>
     </button>
   )
@@ -111,7 +111,7 @@ function ProductArc() {
   }
 
   return (
-    <div role="group" aria-roledescription="carousel" aria-label={t('hero.shelfLabel')} className="relative isolate -mt-[104px] overflow-x-clip sm:-mt-[128px] lg:-mt-[92px]">
+    <div role="group" aria-roledescription="carousel" aria-label={t('hero.shelfLabel')} className="relative isolate -mt-[104px] overflow-x-clip sm:-mt-[128px] lg:-mt-2">
       {/* The link under the arc gives the same access without repeating every product. */}
       <div
         aria-hidden="true"

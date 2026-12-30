@@ -17,19 +17,19 @@ function PageHeader({ title, description, picture, showEye, children }) {
       <div
         className={`relative mx-auto px-6 pt-12 md:pt-16 ${
           picture
-            ? 'grid max-w-7xl gap-10 lg:max-w-none lg:grid-cols-[5fr_6fr] lg:items-center lg:gap-12 lg:pl-[max(2rem,calc(50%-38rem))] lg:pr-[max(2rem,calc(20%-15.2rem))] 2xl:gap-16'
+            ? 'grid max-w-7xl gap-10 lg:max-w-none lg:grid-cols-2 lg:pt-20 lg:items-center lg:gap-12 lg:pl-[max(2rem,calc(50%-38rem))] lg:pr-[max(2rem,calc(20%-15.2rem))] 2xl:gap-16'
             : 'max-w-7xl lg:px-8'
         }`}
       >
         <div className={picture ? 'lg:pb-24' : 'pb-16 md:pb-24'}>
           <h1
-            className={`max-w-3xl text-balance text-4xl font-bold leading-tight tracking-tight md:text-5xl lg:text-6xl lg:leading-[1.05] ${
-              picture ? 'xl:text-[clamp(3.75rem,4.3vw,6rem)]' : ''
+            className={`max-w-3xl text-balance text-4xl font-bold leading-tight tracking-tight md:text-5xl lg:leading-[1.05] ${
+              picture ? 'lg:text-[min(3.7vw,3.5rem)] min-[106rem]:text-[clamp(3.5rem,3.4vw,4.5rem)]' : 'lg:text-6xl'
             }`}
           >
             {title}
           </h1>
-          <p className={`mt-5 max-w-2xl text-lg leading-8 text-[#D5DFF2] ${picture ? 'text-pretty 2xl:mt-7 2xl:text-[1.375rem] 2xl:leading-9' : ''}`}>
+          <p className={`mt-5 max-w-2xl text-lg leading-8 text-[#D5DFF2] lg:text-balance lg:text-xl lg:leading-8 ${picture ? 'lg:mt-7 min-[118rem]:text-[1.375rem] min-[118rem]:leading-9' : 'xl:text-[1.375rem] xl:leading-9'}`}>
             {description}
           </p>
           {children}

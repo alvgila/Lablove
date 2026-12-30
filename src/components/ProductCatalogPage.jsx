@@ -55,7 +55,7 @@ function FilterButton({ isActive, onClick, children }) {
       type="button"
       aria-pressed={isActive}
       onClick={onClick}
-      className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-full border px-4 font-semibold transition-colors ${
+      className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-lg border px-4 font-semibold ${
         isActive
           ? 'border-[#003F7D] bg-[#003F7D] text-white'
           : 'border-[#5C6F9E]/35 bg-white text-[#003F7D] hover:border-[#003F7D]'
@@ -187,7 +187,7 @@ function ProductCatalogPage() {
               <ProductLineIcon name={category.icon} className="h-10 w-10 shrink-0 self-start text-[#003F7D] md:h-16 md:w-16 md:self-center" />
               <div>
                 <h2 className="text-3xl font-bold leading-tight tracking-tight md:text-4xl">{category.title}</h2>
-                <p className="mt-2 max-w-2xl text-lg leading-7 text-[#5C6F9E]">{category.description}</p>
+                <p className="mt-2 max-w-2xl text-balance text-lg leading-7 text-[#5C6F9E]">{category.description}</p>
               </div>
             </div>
             <ul className="mt-6 grid gap-x-6 gap-y-2 sm:grid-cols-2 sm:gap-y-10 md:mt-8 lg:grid-cols-3 xl:grid-cols-4">
@@ -205,10 +205,10 @@ function ProductCatalogPage() {
             <h2 className="text-2xl font-bold">{t('products.filters.emptyTitle')}</h2>
             <p className="mt-3 max-w-xl text-lg leading-8 text-[#5C6F9E]">{t('products.filters.emptyDescription')}</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <button type="button" onClick={clearFilters} className="min-h-12 rounded-full bg-[#003F7D] px-6 font-bold text-white transition-colors hover:bg-[#002F63]">
+              <button type="button" onClick={clearFilters} className="btn">
                 {t('products.filters.clear')}
               </button>
-              <a href="/#contacto" className="inline-flex min-h-12 items-center rounded-full border border-[#5C6F9E]/50 bg-white px-6 font-bold text-[#003F7D] transition-colors hover:border-[#003F7D]">
+              <a href="/#contacto" className="btn btn-soft">
                 {t('products.filters.ask')}
               </a>
             </div>

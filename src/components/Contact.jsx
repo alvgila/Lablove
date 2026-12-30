@@ -62,8 +62,8 @@ function Contact({ isExport = false }) {
     <section id="contacto" className="bg-[#EAEFF8] py-20 md:py-28">
       <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[2fr_3fr] lg:gap-20 lg:px-8">
         <div>
-          <h2 className="text-balance text-4xl font-bold tracking-tight md:text-5xl">{t(`${texts}.title`)}</h2>
-          <p className="mt-6 text-lg leading-8 text-[#4A5C8A]">{t(`${texts}.description`)}</p>
+          <h2 className="text-balance text-4xl font-bold tracking-tight md:text-5xl lg:text-4xl xl:text-5xl">{t(`${texts}.title`)}</h2>
+          <p className="mt-6 text-balance text-lg leading-8 text-[#4A5C8A]">{t(`${texts}.description`)}</p>
           {isExport && (
             <ol className="mt-8 grid gap-6">
               {t('export.steps', { returnObjects: true }).map((step, index) => (
@@ -71,7 +71,7 @@ function Contact({ isExport = false }) {
                   <span className="w-7 shrink-0 text-4xl font-bold leading-none" aria-hidden="true">{index + 1}</span>
                   <div>
                     <h3 className="text-xl font-bold leading-tight">{step.title}</h3>
-                    <p className="mt-1 leading-7 text-[#4A5C8A]">{step.description}</p>
+                    <p className="mt-1 text-balance leading-7 text-[#4A5C8A]">{step.description}</p>
                   </div>
                 </li>
               ))}
@@ -88,7 +88,7 @@ function Contact({ isExport = false }) {
                 {phone.label}
               </a>
               <p className="mt-5 text-[#4A5C8A]">{t('contact.addressTitle')}</p>
-              <p className="mt-1 text-lg font-bold">{address}</p>
+              <p className="mt-1 text-balance text-lg font-bold">{address}</p>
             </>
           )}
         </div>
@@ -163,7 +163,7 @@ function Contact({ isExport = false }) {
           </label>
           <button
             type="submit"
-            className="min-h-12 rounded-full bg-[#003F7D] px-7 font-bold text-white transition-colors hover:bg-[#002F63]"
+            className="btn btn-solid"
           >
             {t(`${texts}.submit`)}
           </button>
@@ -176,7 +176,7 @@ function Contact({ isExport = false }) {
                 <button
                   type="button"
                   onClick={copyDraft}
-                  className="mt-4 min-h-11 rounded-full border border-[#003F7D] bg-white px-5 font-bold text-[#003F7D] transition-colors hover:bg-[#003F7D] hover:text-white"
+                  className="btn btn-soft mt-4"
                 >
                   {t('contact.copy')}
                 </button>

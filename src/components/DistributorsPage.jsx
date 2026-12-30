@@ -18,7 +18,7 @@ function DistributorsPage() {
               <a
                 key={country.id}
                 href={`#${country.id}`}
-                className="inline-flex min-h-11 items-center rounded-full border border-white/50 px-5 font-bold transition-colors hover:border-white hover:bg-white/10"
+                className="btn btn-white btn-soft"
               >
                 {country.country}
               </a>
@@ -52,11 +52,11 @@ function DistributorsPage() {
         <section className="flex flex-col gap-7 border-t border-[#5C6F9E]/25 pt-14 lg:flex-row lg:items-center lg:justify-between lg:gap-20">
           <div className="max-w-2xl">
             <h2 className="text-3xl font-bold tracking-tight md:text-4xl">{t('distributors.export.title')}</h2>
-            <p className="mt-4 text-lg leading-8 text-[#5C6F9E]">{t('distributors.export.description')}</p>
+            <p className="mt-4 text-balance text-lg leading-8 text-[#5C6F9E]">{t('distributors.export.description')}</p>
           </div>
           <a
             href="/comercio-exterior"
-            className="inline-flex min-h-12 w-fit shrink-0 items-center rounded-full bg-[#003F7D] px-7 font-bold text-white transition-colors hover:bg-[#002F63]"
+            className="btn w-fit shrink-0"
           >
             {t('distributors.export.cta')}
           </a>
